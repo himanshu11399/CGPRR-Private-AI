@@ -1,0 +1,124 @@
+[
+ {
+  "id": "J1",
+  "title": "ICU Consultant",
+  "employer": "Multi-speciality hospital, Chennai",
+  "required_degree": "PG",
+  "eligible_specialties": [
+   "Anaesthesia",
+   "General Medicine"
+  ],
+  "relevant_settings": [
+   "ICU"
+  ],
+  "min_relevant_years": 5,
+  "min_publications": 0,
+  "required_skills": [
+   "ventilator management",
+   "ACLS",
+   "central line insertion",
+   "sepsis management"
+  ],
+  "preferred_skills": [
+   "FCCS",
+   "bronchoscopy"
+  ],
+  "description": "Consultant for a 40-bed medical-surgical ICU. Manages ventilated patients, sepsis and shock, performs central lines, leads ICU rounds."
+ },
+ {
+  "id": "J2",
+  "title": "Assistant Professor, Paediatrics",
+  "employer": "Medical college, Patna",
+  "required_degree": "PG",
+  "eligible_specialties": [
+   "Paediatrics"
+  ],
+  "relevant_settings": [
+   "teaching"
+  ],
+  "min_relevant_years": 3,
+  "min_publications": 2,
+  "required_skills": [
+   "undergraduate teaching",
+   "NICU care",
+   "paediatric emergencies"
+  ],
+  "preferred_skills": [
+   "research methodology",
+   "neonatal resuscitation"
+  ],
+  "description": "Faculty post in paediatrics: teaching MBBS students, NICU duties, research and departmental work."
+ },
+ {
+  "id": "J3",
+  "title": "Emergency Physician",
+  "employer": "Tertiary hospital, Kolkata",
+  "required_degree": "PG",
+  "eligible_specialties": [
+   "Emergency Medicine",
+   "General Medicine"
+  ],
+  "relevant_settings": [
+   "emergency"
+  ],
+  "min_relevant_years": 2,
+  "min_publications": 0,
+  "required_skills": [
+   "ACLS",
+   "ATLS",
+   "trauma triage"
+  ],
+  "preferred_skills": [
+   "POCUS",
+   "toxicology"
+  ],
+  "description": "Emergency department physician on a rotating roster; resuscitation, trauma triage and point-of-care ultrasound."
+ },
+ {
+  "id": "J4",
+  "title": "Consultant Obstetrician and Gynaecologist",
+  "employer": "Women's hospital, Mumbai",
+  "required_degree": "PG",
+  "eligible_specialties": [
+   "Obstetrics and Gynaecology"
+  ],
+  "relevant_settings": [
+   "labour room",
+   "gynaecology"
+  ],
+  "min_relevant_years": 4,
+  "min_publications": 0,
+  "required_skills": [
+   "high-risk pregnancy",
+   "caesarean section",
+   "laparoscopic surgery"
+  ],
+  "preferred_skills": [
+   "infertility management",
+   "colposcopy"
+  ],
+  "description": "Consultant for high-risk obstetrics and gynaecological surgery including laparoscopy."
+ },
+ {
+  "id": "J5",
+  "title": "Medical Officer",
+  "employer": "Rural health centre, Odisha",
+  "required_degree": "MBBS",
+  "eligible_specialties": [],
+  "relevant_settings": [
+   "any"
+  ],
+  "min_relevant_years": 1,
+  "min_publications": 0,
+  "required_skills": [
+   "primary care",
+   "BLS",
+   "community health"
+  ],
+  "preferred_skills": [
+   "Odia language",
+   "immunisation programmes"
+  ],
+  "description": "Medical officer at a rural primary health centre: OPD, immunisation camps, community health programmes."
+ }
+]

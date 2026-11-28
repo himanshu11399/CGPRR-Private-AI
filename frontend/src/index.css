@@ -1,0 +1,122 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Monochrome design tokens: white + black with a neutral grey scale.
+ * One semantic exception: red, reserved for "blocked" and "fail" so a stopped answer is
+ * unmistakable. Depth comes from 1px borders and grey steps, never coloured fills.
+ */
+:root {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --subtle: #f5f5f5;
+  --hover: #fafafa;
+  --border: #e5e5e5;
+  --border-strong: #d4d4d4;
+  --text: #0a0a0a;
+  --muted: #525252;
+  --faint: #a3a3a3;
+  --primary: #0a0a0a;
+  --primary-hover: #262626;
+  --on-primary: #ffffff;
+  --grey-1: #0a0a0a;
+  --grey-2: #525252;
+  --grey-3: #a3a3a3;
+  --grey-4: #d4d4d4;
+  --danger: #dc2626;
+  --danger-soft: #fef2f2;
+  --grid-dot: rgba(10, 10, 10, 0.07);
+}
+
+.dark {
+  --bg: #000000;
+  --surface: #0a0a0a;
+  --subtle: #171717;
+  --hover: #111111;
+  --border: #262626;
+  --border-strong: #404040;
+  --text: #fafafa;
+  --muted: #a3a3a3;
+  --faint: #737373;
+  --primary: #fafafa;
+  --primary-hover: #e5e5e5;
+  --on-primary: #0a0a0a;
+  --grey-1: #fafafa;
+  --grey-2: #a3a3a3;
+  --grey-3: #737373;
+  --grey-4: #404040;
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.1);
+  --grid-dot: rgba(255, 255, 255, 0.07);
+}
+
+@theme inline {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Code", Consolas, monospace;
+
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-subtle: var(--subtle);
+  --color-hover: var(--hover);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-on-primary: var(--on-primary);
+  --color-grey-1: var(--grey-1);
+  --color-grey-2: var(--grey-2);
+  --color-grey-3: var(--grey-3);
+  --color-grey-4: var(--grey-4);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+
+  /* Cards 12px; nested elements 8px; chips and small controls 6px. */
+  --radius-card: 12px;
+  --radius-inner: 8px;
+  --radius-chip: 6px;
+
+  --animate-shimmer: shimmer 1.4s ease-in-out infinite;
+  --animate-fade-up: fade-up 220ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-sheet-up: sheet-up 260ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-sheet-left: sheet-left 260ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-overlay: overlay 200ms ease-out both;
+  --animate-pulse-dot: pulse-dot 1s ease-in-out infinite;
+
+  @keyframes shimmer { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+  @keyframes fade-up { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @keyframes sheet-up { from { transform: translateY(100%); } to { transform: none; } }
+  @keyframes sheet-left { from { transform: translateX(100%); } to { transform: none; } }
+  @keyframes overlay { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes pulse-dot { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.5); opacity: 0.4; } }
+}
+
+@layer base {
+  html { background: var(--bg); color: var(--text); }
+  body {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+  h1, h2, h3 { letter-spacing: -0.015em; }
+  :focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; border-radius: 4px; }
+  ::selection { background: var(--text); color: var(--bg); }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+  }
+}
+
+@layer utilities {
+  .bg-dots {
+    background-image: radial-gradient(var(--grid-dot) 1px, transparent 1px);
+    background-size: 16px 16px;
+  }
+  .scrollbar-none { scrollbar-width: none; }
+  .scrollbar-none::-webkit-scrollbar { display: none; }
+}

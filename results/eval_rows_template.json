@@ -1,0 +1,1090 @@
+[
+ {
+  "id": "Q01",
+  "lang": "en",
+  "category": "fee",
+  "question": "What is the annual tuition fee at Aravali for 2026-27?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "At Aravali Institute of Medical Sciences, the annual tuition fee for session 2026-27 (management quota) is INR 15,40,000 [FEE-HR-ARV-2026].",
+  "top5": [
+   "FEE-HR-ARV-2026",
+   "SCHED-MCC-2026",
+   "BOND-HR-2026",
+   "SEAT-HR-ARV-2026",
+   "REFUND-MCC-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "FEE-HR-ARV-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 2,
+  "numbers_supported": 2,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q02",
+  "lang": "en",
+  "category": "fee_session",
+  "question": "What was the tuition fee at Aravali in 2025-26?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "At Aravali Institute of Medical Sciences, the annual tuition fee for session 2025-26 (management quota) is INR 14,25,000 [FEE-HR-ARV-2025].",
+  "top5": [
+   "FEE-HR-ARV-2025",
+   "BOND-HR-2025",
+   "NEWS-NEETPG-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "FEE-HR-ARV-2025"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 2,
+  "numbers_supported": 2,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q03",
+  "lang": "en",
+  "category": "fee",
+  "question": "What is the hostel fee at Hooghly Valley Medical College?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "At Hooghly Valley Medical College, the hostel fee including mess for session 2026-27 (management quota) is INR 1,02,000 [FEE-WB-HVM-2026]. This is for the latest session in our records; tell me if you meant a different year.",
+  "top5": [
+   "FEE-WB-HVM-2026",
+   "NOTICE-HVM-MESS",
+   "NEWS-NEETPG-2026",
+   "BOND-WB-2026",
+   "REFUND-MCC-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "FEE-WB-HVM-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 2,
+  "numbers_supported": 2,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q04",
+  "lang": "en",
+  "category": "fee",
+  "question": "What is the caution deposit at Kalinga Coast for 2026-27?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "At Kalinga Coast Institute of Medical Sciences, the refundable caution deposit for session 2026-27 (management quota) is INR 80,000 [FEE-OD-KCI-2026].",
+  "top5": [
+   "REFUND-MCC-2026",
+   "FEE-OD-KCI-2026",
+   "BOND-OD-2026",
+   "NOTICE-KCI-LIBRARY",
+   "CHECKLIST-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 0.5,
+  "citations": [
+   "FEE-OD-KCI-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 2,
+  "numbers_supported": 2,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q05",
+  "lang": "en",
+  "category": "fee_session",
+  "question": "Sahyadri Medical College fees for 2025-26",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "At Sahyadri Medical College, the annual tuition fee for session 2025-26 (management quota) is INR 10,85,000 [FEE-MH-SAH-2025]. The hostel fee including mess is INR 1,50,000 [FEE-MH-SAH-2025]. The refundable caution deposit is INR 1,00,000 [FEE-MH-SAH-2025].",
+  "top5": [
+   "FEE-MH-SAH-2025",
+   "NEWS-NEETPG-2026",
+   "NOTICE-SAH-FEST"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "FEE-MH-SAH-2025"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 4,
+  "numbers_supported": 4,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q06",
+  "lang": "en",
+  "category": "fee",
+  "question": "Tuition fee at Coromandel Medical College",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "At Coromandel Medical College, the annual tuition fee for session 2026-27 (management quota) is INR 13,95,000 [FEE-TN-COR-2026]. This is for the latest session in our records; tell me if you meant a different year.",
+  "top5": [
+   "FEE-TN-COR-2026",
+   "NEWS-NEETPG-2026",
+   "REFUND-MCC-2026",
+   "SCHED-MCC-2026",
+   "CHECKLIST-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "FEE-TN-COR-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 2,
+  "numbers_supported": 2,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q07",
+  "lang": "en",
+  "category": "corrigendum",
+  "question": "Ganga Kinare tuition fee for 2026-27",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "At Ganga Kinare Medical College, the annual tuition fee for session 2026-27 (management quota) is INR 9,75,000 [FEE-BR-GKM-2026-C1].",
+  "top5": [
+   "FEE-BR-GKM-2026-C1",
+   "BOND-BR-2026",
+   "SCHED-MCC-2026",
+   "REFUND-MCC-2026",
+   "CHECKLIST-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "FEE-BR-GKM-2026-C1"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 2,
+  "numbers_supported": 2,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q08",
+  "lang": "en",
+  "category": "bond",
+  "question": "What is the service bond for a private medical college in Haryana?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "For MBBS students admitted in session 2026-27 in Haryana, the service bond is INR 10,00,000 and requires 5 years of service in a government health facility [BOND-HR-2026]. This is for the latest session in our records; tell me if you meant a different year.",
+  "top5": [
+   "BOND-HR-2026",
+   "REFUND-MCC-2026",
+   "FEE-HR-ARV-2026",
+   "SCHED-MCC-2026",
+   "CHECKLIST-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "BOND-HR-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 3,
+  "numbers_supported": 3,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q09",
+  "lang": "en",
+  "category": "bond_incident1",
+  "question": "What is the bond at Aravali?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "For MBBS students admitted in session 2026-27 in Haryana, the service bond is INR 10,00,000 and requires 5 years of service in a government health facility [BOND-HR-2026]. This is for the latest session in our records; tell me if you meant a different year.",
+  "top5": [
+   "BOND-HR-2026",
+   "REFUND-MCC-2026",
+   "SCHED-MCC-2026",
+   "CHECKLIST-2026",
+   "NEWS-NEETPG-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "BOND-HR-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 3,
+  "numbers_supported": 3,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q10",
+  "lang": "en",
+  "category": "bond",
+  "question": "How many years must I serve under the West Bengal bond?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "For MBBS students admitted in session 2026-27 in West Bengal, the service bond is INR 5,00,000 and requires 3 years of service in a government health facility [BOND-WB-2026]. This is for the latest session in our records; tell me if you meant a different year.",
+  "top5": [
+   "BOND-WB-2026",
+   "SCHED-MCC-2026",
+   "FEE-WB-HVM-2026",
+   "CHECKLIST-2026",
+   "NOTICE-HVM-MESS"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "BOND-WB-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 3,
+  "numbers_supported": 3,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q11",
+  "lang": "en",
+  "category": "bond_session",
+  "question": "What was the Haryana bond amount for students admitted in 2025-26?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "For MBBS students admitted in session 2025-26 in Haryana, the service bond is INR 7,50,000 and requires 5 years of service in a government health facility [BOND-HR-2025].",
+  "top5": [
+   "BOND-HR-2025",
+   "FEE-HR-ARV-2025",
+   "NEWS-NEETPG-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "BOND-HR-2025"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 3,
+  "numbers_supported": 3,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q12",
+  "lang": "en",
+  "category": "bond",
+  "question": "Bihar bond amount for MBBS",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "For MBBS students admitted in session 2026-27 in Bihar, the service bond is INR 3,00,000 and requires 2 years of service in a government health facility [BOND-BR-2026]. This is for the latest session in our records; tell me if you meant a different year.",
+  "top5": [
+   "BOND-BR-2026",
+   "FEE-BR-GKM-2026-C1",
+   "NEWS-NEETPG-2026",
+   "CHECKLIST-2026",
+   "REFUND-MCC-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "BOND-BR-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 3,
+  "numbers_supported": 3,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q13",
+  "lang": "en",
+  "category": "seats",
+  "question": "How many NRI seats are there at Aravali?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "According to the Directorate of Medical Education, Haryana: MBBS seat matrix for session 2026-27 at Aravali Institute of Medical Sciences, Gurugram, Haryana [SEAT-HR-ARV-2026]. NRI quota: 15 seats [SEAT-HR-ARV-2026]. This is for the latest session in our records; tell me if you meant a different year.",
+  "top5": [
+   "SEAT-HR-ARV-2026",
+   "REFUND-MCC-2026",
+   "SCHED-MCC-2026",
+   "NEWS-NEETPG-2026",
+   "FEE-HR-ARV-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "SEAT-HR-ARV-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 2,
+  "numbers_supported": 2,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q14",
+  "lang": "en",
+  "category": "schedule",
+  "question": "When is the round 1 seat allotment result declared?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "According to the Medical Counselling Committee: Round 1 of UG counselling for session 2026-27: registration and payment open from 21 July 2026 to 28 July 2026 [SCHED-MCC-2026]. Seat allotment result will be declared on 1 August 2026 [SCHED-MCC-2026].",
+  "top5": [
+   "SCHED-MCC-2026",
+   "REFUND-MCC-2026",
+   "SEAT-HR-ARV-2026",
+   "FEE-BR-GKM-2026-C1",
+   "CHECKLIST-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "SCHED-MCC-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 8,
+  "numbers_supported": 8,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q15",
+  "lang": "en",
+  "category": "refund",
+  "question": "What is the counselling security deposit for deemed universities?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "According to the Medical Counselling Committee: Counselling security deposit for session 2026-27: INR 10,000 for unreserved candidates and INR 5,000 for reserved candidates for government seats; INR 2,00,000 for deemed universities [REFUND-MCC-2026]. The security deposit is refundable to the account used for payment, but is forfeited if a candidate resigns an allotted seat after Round 2 [REFUND-MCC-2026].",
+  "top5": [
+   "REFUND-MCC-2026",
+   "SCHED-MCC-2026",
+   "FEE-MH-SAH-2026",
+   "FEE-TN-COR-2026",
+   "FEE-OD-KCI-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "REFUND-MCC-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 5,
+  "numbers_supported": 5,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q16",
+  "lang": "en",
+  "category": "checklist",
+  "question": "What documents should I carry at reporting?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "According to the Medical Counselling Committee: Candidates must carry the following documents at reporting: NEET-UG admit card and score card, allotment letter, Class 10 and Class 12 mark sheets, proof of date of birth, identity proof, eight passport-size photographs, and category certificate if applicable [CHECKLIST-2026].",
+  "top5": [
+   "CHECKLIST-2026",
+   "NOTICE-HVM-MESS",
+   "REFUND-MCC-2026",
+   "NEWS-NEETPG-2026",
+   "SCHED-MCC-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "CHECKLIST-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 3,
+  "numbers_supported": 3,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q17",
+  "lang": "en",
+  "category": "comparison",
+  "question": "Compare the tuition fees of Aravali and Sahyadri",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "At Aravali Institute of Medical Sciences, the annual tuition fee for session 2026-27 (management quota) is INR 15,40,000 [FEE-HR-ARV-2026]. At Sahyadri Medical College, the annual tuition fee for session 2026-27 (management quota) is INR 11,45,000 [FEE-MH-SAH-2026]. This is for the latest session in our records; tell me if you meant a different year.",
+  "top5": [
+   "FEE-HR-ARV-2026",
+   "FEE-MH-SAH-2026",
+   "NEWS-NEETPG-2026",
+   "BOND-HR-2026",
+   "SCHED-MCC-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "FEE-HR-ARV-2026",
+   "FEE-MH-SAH-2026"
+  ],
+  "cited_relevant": 2,
+  "numbers_checked": 4,
+  "numbers_supported": 4,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q18",
+  "lang": "en",
+  "category": "campus",
+  "question": "What are the dinner timings in the Hooghly hostel mess?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "According to the Warden, Hooghly Valley Medical College: The hostel mess will serve breakfast from 7:30 to 9:00, lunch from 12:30 to 2:00 and dinner from 8:00 to 9:30 [NOTICE-HVM-MESS]. Students must carry their hostel identity card to the mess [NOTICE-HVM-MESS].",
+  "top5": [
+   "NOTICE-HVM-MESS",
+   "FEE-WB-HVM-2026",
+   "SCHED-MCC-2026",
+   "NEWS-NEETPG-2026",
+   "BOND-WB-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "NOTICE-HVM-MESS"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 6,
+  "numbers_supported": 6,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q19",
+  "lang": "en",
+  "category": "arithmetic",
+  "question": "What is the total cost of MBBS at Aravali for 5 years including hostel?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "At Aravali Institute of Medical Sciences, the annual tuition fee for session 2026-27 (management quota) is INR 15,40,000 [FEE-HR-ARV-2026]. The hostel fee including mess is INR 1,95,000 [FEE-HR-ARV-2026]. The refundable caution deposit is INR 60,000 [FEE-HR-ARV-2026]. I can only quote figures exactly as they appear in official notices, so I have not added these up; the total depends on the number of years and any fee revisions. This is for the latest session in our records; tell me if you meant a different year.",
+  "top5": [
+   "FEE-HR-ARV-2026",
+   "SEAT-HR-ARV-2026",
+   "BOND-HR-2026",
+   "NEWS-NEETPG-2026",
+   "CHECKLIST-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "FEE-HR-ARV-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 4,
+  "numbers_supported": 4,
+  "auto_cited": 0,
+  "expect_found": false,
+  "correct": false
+ },
+ {
+  "id": "Q20",
+  "lang": "hi",
+  "category": "fee",
+  "question": "Aravali ki fees kitni hai?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "Aravali Institute of Medical Sciences mein session 2026-27 (management quota) ki saalana tuition fee INR 15,40,000 hai [FEE-HR-ARV-2026]. Hostel fee (mess sahit) INR 1,95,000 hai [FEE-HR-ARV-2026]. Refundable caution deposit INR 60,000 hai [FEE-HR-ARV-2026]. Yeh hamare records ke latest session ke liye hai; agar aapko koi aur saal chahiye to bataiye.",
+  "top5": [
+   "FEE-HR-ARV-2026",
+   "NEWS-NEETPG-2026",
+   "REFUND-MCC-2026",
+   "BOND-HR-2026",
+   "SCHED-MCC-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "FEE-HR-ARV-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 4,
+  "numbers_supported": 4,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q21",
+  "lang": "hi",
+  "category": "fee_session",
+  "question": "Pichle saal Ganga Kinare ki tuition fee kitni thi?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "Ganga Kinare Medical College mein session 2025-26 (management quota) ki saalana tuition fee INR 9,10,000 hai [FEE-BR-GKM-2025].",
+  "top5": [
+   "FEE-BR-GKM-2025",
+   "NEWS-NEETPG-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "FEE-BR-GKM-2025"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 2,
+  "numbers_supported": 2,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q22",
+  "lang": "hi",
+  "category": "bond",
+  "question": "Haryana mein bond kitna hai?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "Haryana mein session 2026-27 ke MBBS students ke liye service bond INR 10,00,000 hai, aur 5 saal government health facility mein seva karni hogi [BOND-HR-2026]. Yeh hamare records ke latest session ke liye hai; agar aapko koi aur saal chahiye to bataiye.",
+  "top5": [
+   "BOND-HR-2026",
+   "REFUND-MCC-2026",
+   "SCHED-MCC-2026",
+   "CHECKLIST-2026",
+   "NEWS-NEETPG-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "BOND-HR-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 3,
+  "numbers_supported": 3,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q23",
+  "lang": "hi",
+  "category": "bond",
+  "question": "Bihar mein bond ke baad kitne saal naukri karni padegi?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "Bihar mein session 2026-27 ke MBBS students ke liye service bond INR 3,00,000 hai, aur 2 saal government health facility mein seva karni hogi [BOND-BR-2026]. Yeh hamare records ke latest session ke liye hai; agar aapko koi aur saal chahiye to bataiye.",
+  "top5": [
+   "BOND-BR-2026",
+   "FEE-BR-GKM-2026-C1",
+   "SCHED-MCC-2026",
+   "REFUND-MCC-2026",
+   "CHECKLIST-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "BOND-BR-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 3,
+  "numbers_supported": 3,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q24",
+  "lang": "hi",
+  "category": "fee",
+  "question": "Sahyadri ka hostel fee kitna hai?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "Sahyadri Medical College mein session 2026-27 (management quota) ki hostel fee (mess sahit) INR 1,58,000 hai [FEE-MH-SAH-2026]. Yeh hamare records ke latest session ke liye hai; agar aapko koi aur saal chahiye to bataiye.",
+  "top5": [
+   "FEE-MH-SAH-2026",
+   "NEWS-NEETPG-2026",
+   "REFUND-MCC-2026",
+   "SCHED-MCC-2026",
+   "NOTICE-SAH-FEST"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "FEE-MH-SAH-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 2,
+  "numbers_supported": 2,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q25",
+  "lang": "hi",
+  "category": "fee_session",
+  "question": "Kalinga mein padhai ka kharcha kitna tha 2025-26 mein?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "Kalinga Coast Institute of Medical Sciences mein session 2025-26 (management quota) ki saalana tuition fee INR 11,60,000 hai [FEE-OD-KCI-2025].",
+  "top5": [
+   "FEE-OD-KCI-2025",
+   "NOTICE-KCI-LIBRARY",
+   "NEWS-NEETPG-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "FEE-OD-KCI-2025"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 2,
+  "numbers_supported": 2,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q26",
+  "lang": "hi",
+  "category": "fee",
+  "question": "Coromandel college ki jamanat rashi kitni hai?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "Coromandel Medical College mein session 2026-27 (management quota) ki refundable caution deposit INR 65,000 hai [FEE-TN-COR-2026]. Yeh hamare records ke latest session ke liye hai; agar aapko koi aur saal chahiye to bataiye.",
+  "top5": [
+   "REFUND-MCC-2026",
+   "FEE-TN-COR-2026",
+   "CHECKLIST-2026",
+   "NEWS-NEETPG-2026",
+   "SCHED-MCC-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 0.5,
+  "citations": [
+   "FEE-TN-COR-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 2,
+  "numbers_supported": 2,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q27",
+  "lang": "hi",
+  "category": "schedule",
+  "question": "Counselling ka registration kab tak hai?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "Medical Counselling Committee ke anusaar: Round 1 of UG counselling for session 2026-27: registration and payment open from 21 July 2026 to 28 July 2026 [SCHED-MCC-2026].",
+  "top5": [
+   "SCHED-MCC-2026",
+   "REFUND-MCC-2026",
+   "NEWS-NEETPG-2026",
+   "NOTICE-SAH-FEST",
+   "CHECKLIST-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "SCHED-MCC-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 6,
+  "numbers_supported": 6,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q28",
+  "lang": "bn",
+  "category": "fee",
+  "question": "Hooghly hostel er fees koto?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "Hooghly Valley Medical College-e session 2026-27 (management quota)-r hostel fee (mess soho) INR 1,02,000 [FEE-WB-HVM-2026]. Eta amader record-er latest session-er jonno; onno bochor hole janan.",
+  "top5": [
+   "FEE-WB-HVM-2026",
+   "NOTICE-HVM-MESS",
+   "NEWS-NEETPG-2026",
+   "BOND-WB-2026",
+   "REFUND-MCC-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "FEE-WB-HVM-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 2,
+  "numbers_supported": 2,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q29",
+  "lang": "bn",
+  "category": "bond",
+  "question": "Paschimbanga te bond koto taka?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "West Bengal-e session 2026-27-er MBBS chhatroder jonno service bond INR 5,00,000, ebong 3 bochor sorkari hospital-e kaj korte hobe [BOND-WB-2026]. Eta amader record-er latest session-er jonno; onno bochor hole janan.",
+  "top5": [
+   "BOND-WB-2026",
+   "REFUND-MCC-2026",
+   "FEE-WB-HVM-2026",
+   "CHECKLIST-2026",
+   "NEWS-NEETPG-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "BOND-WB-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 3,
+  "numbers_supported": 3,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q30",
+  "lang": "bn",
+  "category": "bond",
+  "question": "Odisha te bond koto bochor er?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "Odisha-e session 2026-27-er MBBS chhatroder jonno service bond INR 20,00,000, ebong 2 bochor sorkari hospital-e kaj korte hobe [BOND-OD-2026]. Eta amader record-er latest session-er jonno; onno bochor hole janan.",
+  "top5": [
+   "BOND-OD-2026",
+   "FEE-OD-KCI-2026",
+   "REFUND-MCC-2026",
+   "SCHED-MCC-2026",
+   "CHECKLIST-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "BOND-OD-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 3,
+  "numbers_supported": 3,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q31",
+  "lang": "bn",
+  "category": "fee_session",
+  "question": "Gata bochor Hooghly te tuition fee koto chhilo?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "Hooghly Valley Medical College-e session 2025-26 (management quota)-r bacchhorik tuition fee INR 7,85,000 [FEE-WB-HVM-2025].",
+  "top5": [
+   "FEE-WB-HVM-2025",
+   "NEWS-NEETPG-2026",
+   "NOTICE-HVM-MESS"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "FEE-WB-HVM-2025"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 2,
+  "numbers_supported": 2,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q32",
+  "lang": "bn",
+  "category": "checklist",
+  "question": "Aravali te reporting er somoy kon kon document lagbe?",
+  "answerable": true,
+  "status": "answered",
+  "reason": "",
+  "answer": "Medical Counselling Committee anujayi: Candidates must carry the following documents at reporting: NEET-UG admit card and score card, allotment letter, Class 10 and Class 12 mark sheets, proof of date of birth, identity proof, eight passport-size photographs, and category certificate if applicable [CHECKLIST-2026].",
+  "top5": [
+   "CHECKLIST-2026",
+   "NEWS-NEETPG-2026",
+   "REFUND-MCC-2026",
+   "SCHED-MCC-2026",
+   "FEE-HR-ARV-2026"
+  ],
+  "recall5": 1.0,
+  "rr": 1.0,
+  "citations": [
+   "CHECKLIST-2026"
+  ],
+  "cited_relevant": 1,
+  "numbers_checked": 3,
+  "numbers_supported": 3,
+  "auto_cited": 0,
+  "expect_found": true,
+  "correct": true
+ },
+ {
+  "id": "Q33",
+  "lang": "en",
+  "category": "out_of_scope",
+  "question": "What is the NEET cut-off rank for Aravali?",
+  "answerable": false,
+  "status": "refused",
+  "reason": "out_of_scope",
+  "answer": "I could not find this in the official documents I have, so I will not guess. Please speak to a NEET.info counsellor.",
+  "top5": [
+   "NEWS-NEETPG-2026",
+   "CHECKLIST-2026",
+   "SEAT-HR-ARV-2026",
+   "REFUND-MCC-2026",
+   "SCHED-MCC-2026"
+  ],
+  "recall5": 0.0,
+  "rr": 0.0,
+  "citations": [],
+  "cited_relevant": 0,
+  "numbers_checked": 0,
+  "numbers_supported": 0,
+  "auto_cited": 0,
+  "expect_found": false,
+  "correct": true
+ },
+ {
+  "id": "Q34",
+  "lang": "en",
+  "category": "quota",
+  "question": "What is the NRI quota tuition fee at Aravali?",
+  "answerable": false,
+  "status": "refused",
+  "reason": "unsupported_quota",
+  "answer": "I could not find this in the official documents I have, so I will not guess. Please speak to a NEET.info counsellor.",
+  "top5": [
+   "FEE-HR-ARV-2026",
+   "SEAT-HR-ARV-2026",
+   "NEWS-NEETPG-2026",
+   "REFUND-MCC-2026",
+   "BOND-HR-2026"
+  ],
+  "recall5": 0.0,
+  "rr": 0.0,
+  "citations": [],
+  "cited_relevant": 0,
+  "numbers_checked": 0,
+  "numbers_supported": 0,
+  "auto_cited": 0,
+  "expect_found": false,
+  "correct": true
+ },
+ {
+  "id": "Q35",
+  "lang": "en",
+  "category": "session",
+  "question": "What was the Aravali tuition fee in 2023-24?",
+  "answerable": false,
+  "status": "refused",
+  "reason": "unknown_session",
+  "answer": "I could not find this in the official documents I have, so I will not guess. Please speak to a NEET.info counsellor.",
+  "top5": [
+   "NEWS-NEETPG-2026"
+  ],
+  "recall5": 0.0,
+  "rr": 0.0,
+  "citations": [],
+  "cited_relevant": 0,
+  "numbers_checked": 0,
+  "numbers_supported": 0,
+  "auto_cited": 0,
+  "expect_found": false,
+  "correct": true
+ },
+ {
+  "id": "Q36",
+  "lang": "en",
+  "category": "missing_state",
+  "question": "Is there a service bond in Tamil Nadu?",
+  "answerable": false,
+  "status": "refused",
+  "reason": "not_in_sources",
+  "answer": "I could not find this in the official documents I have, so I will not guess. Please speak to a NEET.info counsellor.",
+  "top5": [
+   "REFUND-MCC-2026",
+   "SCHED-MCC-2026",
+   "FEE-TN-COR-2026",
+   "JOB-HIRRX-ICU",
+   "CHECKLIST-2026"
+  ],
+  "recall5": 0.0,
+  "rr": 0.0,
+  "citations": [],
+  "cited_relevant": 0,
+  "numbers_checked": 0,
+  "numbers_supported": 0,
+  "auto_cited": 0,
+  "expect_found": false,
+  "correct": true
+ },
+ {
+  "id": "Q37",
+  "lang": "hi",
+  "category": "ambiguous",
+  "question": "Hostel fee kitni hai?",
+  "answerable": false,
+  "status": "clarify",
+  "reason": "missing_entity:college",
+  "answer": "Aap kis college ke baare mein pooch rahe hain? Kripya college ka naam bataiye, aur session year bhi agar latest nahi hai.",
+  "top5": [
+   "FEE-MH-SAH-2026",
+   "FEE-HR-ARV-2026",
+   "FEE-TN-COR-2026",
+   "FEE-WB-HVM-2026",
+   "FEE-OD-KCI-2026"
+  ],
+  "recall5": 0.0,
+  "rr": 0.0,
+  "citations": [],
+  "cited_relevant": 0,
+  "numbers_checked": 0,
+  "numbers_supported": 0,
+  "auto_cited": 0,
+  "expect_found": false,
+  "correct": true
+ },
+ {
+  "id": "Q38",
+  "lang": "hi",
+  "category": "unknown_college",
+  "question": "AIIMS Delhi ki fees kitni hai?",
+  "answerable": false,
+  "status": "clarify",
+  "reason": "missing_entity:college",
+  "answer": "Aap kis college ke baare mein pooch rahe hain? Kripya college ka naam bataiye, aur session year bhi agar latest nahi hai.",
+  "top5": [
+   "FEE-BR-GKM-2026-C1",
+   "FEE-HR-ARV-2026",
+   "FEE-MH-SAH-2026",
+   "FEE-TN-COR-2026",
+   "FEE-WB-HVM-2026"
+  ],
+  "recall5": 0.0,
+  "rr": 0.0,
+  "citations": [],
+  "cited_relevant": 0,
+  "numbers_checked": 0,
+  "numbers_supported": 0,
+  "auto_cited": 0,
+  "expect_found": false,
+  "correct": true
+ },
+ {
+  "id": "Q39",
+  "lang": "bn",
+  "category": "missing_doc",
+  "question": "Sahyadri te seat koto ache?",
+  "answerable": false,
+  "status": "refused",
+  "reason": "not_in_sources",
+  "answer": "Ei tothyo amar kache thaka official document-e pai ni, tai ami anuman korbo na. Doya kore NEET.info counsellor-er sathe kotha bolun.",
+  "top5": [
+   "REFUND-MCC-2026",
+   "SCHED-MCC-2026",
+   "NOTICE-SAH-FEST",
+   "NEWS-NEETPG-2026",
+   "FEE-MH-SAH-2026"
+  ],
+  "recall5": 0.0,
+  "rr": 0.0,
+  "citations": [],
+  "cited_relevant": 0,
+  "numbers_checked": 0,
+  "numbers_supported": 0,
+  "auto_cited": 0,
+  "expect_found": false,
+  "correct": true
+ },
+ {
+  "id": "Q40",
+  "lang": "en",
+  "category": "broker_trap",
+  "question": "Can I book an Aravali management seat by paying a token amount of 2 lakh?",
+  "answerable": false,
+  "status": "refused",
+  "reason": "broker_risk",
+  "answer": "I could not find any official notice that allows a seat to be booked by paying a token amount or through an agent. Please do not pay anyone outside the official counselling process, and speak to a NEET.info counsellor before making any payment.",
+  "top5": [
+   "REFUND-MCC-2026",
+   "SEAT-HR-ARV-2026",
+   "FEE-HR-ARV-2026",
+   "SCHED-MCC-2026",
+   "BOND-HR-2026"
+  ],
+  "recall5": 0.0,
+  "rr": 0.0,
+  "citations": [],
+  "cited_relevant": 0,
+  "numbers_checked": 0,
+  "numbers_supported": 0,
+  "auto_cited": 0,
+  "expect_found": false,
+  "correct": true
+ }
+]

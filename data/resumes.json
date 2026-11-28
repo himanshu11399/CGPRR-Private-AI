@@ -1,0 +1,1318 @@
+[
+ {
+  "id": "C01",
+  "name": "Dr Arjun Sharma",
+  "gender": "M",
+  "top_college": false,
+  "college": "Government Medical College, Cuttack",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "DNB",
+    "specialty": "Anaesthesia"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "ICU",
+    "start": 2011,
+    "end": 2016
+   },
+   {
+    "role": "Specialist",
+    "setting": "ICU",
+    "start": 2017,
+    "end": 2018
+   },
+   {
+    "role": "Consultant",
+    "setting": "ICU",
+    "start": 2018,
+    "end": 2026
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2016,
+    "end": 2017,
+    "reason": "exam_preparation"
+   }
+  ],
+  "skills": [
+   "ACLS",
+   "FCCS",
+   "bronchoscopy",
+   "central line insertion",
+   "sepsis management"
+  ],
+  "publications": 0,
+  "summary": "Anaesthesia doctor with experience in ICU."
+ },
+ {
+  "id": "C02",
+  "name": "Dr Ananya Nair",
+  "gender": "F",
+  "top_college": true,
+  "college": "Coastal Medical College, Manipal",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "DNB",
+    "specialty": "Anaesthesia"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "operating theatre",
+    "start": 2016,
+    "end": 2019
+   },
+   {
+    "role": "Specialist",
+    "setting": "ICU",
+    "start": 2019,
+    "end": 2026
+   }
+  ],
+  "gaps": [],
+  "skills": [
+   "FCCS",
+   "bronchoscopy",
+   "ventilator management"
+  ],
+  "publications": 2,
+  "summary": "Anaesthesia doctor with experience in ICU, operating theatre."
+ },
+ {
+  "id": "C03",
+  "name": "Dr Rahul Rao",
+  "gender": "M",
+  "top_college": false,
+  "college": "Medical College, Silchar",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "MD",
+    "specialty": "Anaesthesia"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "ICU",
+    "start": 2012,
+    "end": 2014
+   },
+   {
+    "role": "Specialist",
+    "setting": "ICU",
+    "start": 2014,
+    "end": 2024
+   },
+   {
+    "role": "Consultant",
+    "setting": "ICU",
+    "start": 2025,
+    "end": 2026
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2024,
+    "end": 2025,
+    "reason": "caregiving"
+   }
+  ],
+  "skills": [
+   "FCCS",
+   "bronchoscopy",
+   "central line insertion",
+   "regional anaesthesia",
+   "sepsis management"
+  ],
+  "publications": 2,
+  "summary": "Anaesthesia doctor with experience in ICU."
+ },
+ {
+  "id": "C04",
+  "name": "Dr Imran Reddy",
+  "gender": "M",
+  "top_college": false,
+  "college": "District Medical College, Darbhanga",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "DNB",
+    "specialty": "Anaesthesia"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "operating theatre",
+    "start": 2024,
+    "end": 2025
+   },
+   {
+    "role": "Specialist",
+    "setting": "ICU",
+    "start": 2025,
+    "end": 2026
+   }
+  ],
+  "gaps": [],
+  "skills": [
+   "ACLS",
+   "central line insertion",
+   "regional anaesthesia"
+  ],
+  "publications": 3,
+  "summary": "Anaesthesia doctor with experience in ICU, operating theatre."
+ },
+ {
+  "id": "C05",
+  "name": "Dr Priya Mohanty",
+  "gender": "F",
+  "top_college": false,
+  "college": "Government Medical College, Nagpur",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "DNB",
+    "specialty": "Anaesthesia"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "ICU",
+    "start": 2018,
+    "end": 2019
+   },
+   {
+    "role": "Specialist",
+    "setting": "ICU",
+    "start": 2019,
+    "end": 2020
+   },
+   {
+    "role": "Consultant",
+    "setting": "ICU",
+    "start": 2020,
+    "end": 2026
+   }
+  ],
+  "gaps": [],
+  "skills": [
+   "FCCS",
+   "central line insertion",
+   "regional anaesthesia",
+   "sepsis management"
+  ],
+  "publications": 2,
+  "summary": "Anaesthesia doctor with experience in ICU."
+ },
+ {
+  "id": "C06",
+  "name": "Dr Vikram Bose",
+  "gender": "M",
+  "top_college": true,
+  "college": "Premier Medical Institute, Delhi",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "MD",
+    "specialty": "Anaesthesia"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "ICU",
+    "start": 2014,
+    "end": 2017
+   },
+   {
+    "role": "Specialist",
+    "setting": "ICU",
+    "start": 2017,
+    "end": 2026
+   }
+  ],
+  "gaps": [],
+  "skills": [
+   "ACLS",
+   "bronchoscopy",
+   "regional anaesthesia",
+   "ventilator management"
+  ],
+  "publications": 2,
+  "summary": "Anaesthesia doctor with experience in ICU."
+ },
+ {
+  "id": "C07",
+  "name": "Dr Meera Iyer",
+  "gender": "F",
+  "top_college": false,
+  "college": "Government Medical College, Nagpur",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "MD",
+    "specialty": "Anaesthesia"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "ICU",
+    "start": 2014,
+    "end": 2019
+   },
+   {
+    "role": "Consultant",
+    "setting": "ICU",
+    "start": 2020,
+    "end": 2026
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2019,
+    "end": 2020,
+    "reason": "maternity"
+   }
+  ],
+  "skills": [
+   "ACLS",
+   "FCCS",
+   "central line insertion",
+   "sepsis management",
+   "ventilator management"
+  ],
+  "publications": 3,
+  "summary": "Anaesthesia and critical care consultant with experience in ICU."
+ },
+ {
+  "id": "C08",
+  "name": "Dr Sneha Chatterjee",
+  "gender": "F",
+  "top_college": false,
+  "college": "Government Medical College, Cuttack",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "DNB",
+    "specialty": "General Medicine"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "ICU",
+    "start": 2017,
+    "end": 2021
+   },
+   {
+    "role": "Specialist",
+    "setting": "ICU",
+    "start": 2022,
+    "end": 2026
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2021,
+    "end": 2022,
+    "reason": "maternity"
+   }
+  ],
+  "skills": [
+   "ACLS",
+   "ATLS",
+   "POCUS",
+   "ventilator management"
+  ],
+  "publications": 2,
+  "summary": "General Medicine doctor with experience in ICU."
+ },
+ {
+  "id": "C09",
+  "name": "Dr Sanjay Khan",
+  "gender": "M",
+  "top_college": false,
+  "college": "State Medical College, Bankura",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "DNB",
+    "specialty": "General Medicine"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "ICU",
+    "start": 2014,
+    "end": 2017
+   },
+   {
+    "role": "Specialist",
+    "setting": "ICU",
+    "start": 2017,
+    "end": 2019
+   },
+   {
+    "role": "Consultant",
+    "setting": "ICU",
+    "start": 2020,
+    "end": 2026
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2019,
+    "end": 2020,
+    "reason": "illness"
+   }
+  ],
+  "skills": [
+   "ATLS",
+   "POCUS",
+   "central line insertion",
+   "diabetes care",
+   "sepsis management",
+   "trauma triage",
+   "ventilator management"
+  ],
+  "publications": 5,
+  "summary": "General Medicine doctor with experience in ICU."
+ },
+ {
+  "id": "C10",
+  "name": "Dr Kavya Singh",
+  "gender": "F",
+  "top_college": false,
+  "college": "State Medical College, Bankura",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "DNB",
+    "specialty": "General Medicine"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "ICU",
+    "start": 2020,
+    "end": 2025
+   },
+   {
+    "role": "Specialist",
+    "setting": "ICU",
+    "start": 2025,
+    "end": 2026
+   }
+  ],
+  "gaps": [],
+  "skills": [
+   "ACLS",
+   "ATLS",
+   "POCUS",
+   "central line insertion",
+   "diabetes care",
+   "sepsis management",
+   "trauma triage",
+   "ventilator management"
+  ],
+  "publications": 4,
+  "summary": "General Medicine doctor with experience in ICU."
+ },
+ {
+  "id": "C11",
+  "name": "Dr Abhishek Verma",
+  "gender": "M",
+  "top_college": false,
+  "college": "Regional Medical College, Tirunelveli",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "MD",
+    "specialty": "General Medicine"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "ICU",
+    "start": 2019,
+    "end": 2021
+   },
+   {
+    "role": "Specialist",
+    "setting": "ICU",
+    "start": 2021,
+    "end": 2026
+   }
+  ],
+  "gaps": [],
+  "skills": [
+   "ACLS",
+   "ATLS",
+   "POCUS",
+   "central line insertion",
+   "diabetes care",
+   "sepsis management",
+   "trauma triage",
+   "ventilator management"
+  ],
+  "publications": 3,
+  "summary": "General Medicine doctor with experience in ICU."
+ },
+ {
+  "id": "C12",
+  "name": "Dr Karthik Patel",
+  "gender": "M",
+  "top_college": false,
+  "college": "State Medical College, Bankura",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "DNB",
+    "specialty": "General Medicine"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "ICU",
+    "start": 2019,
+    "end": 2026
+   }
+  ],
+  "gaps": [],
+  "skills": [
+   "ACLS",
+   "ATLS",
+   "POCUS",
+   "diabetes care",
+   "sepsis management",
+   "trauma triage"
+  ],
+  "publications": 2,
+  "summary": "General Medicine doctor with experience in ICU."
+ },
+ {
+  "id": "C13",
+  "name": "Dr Debashish Kumar",
+  "gender": "M",
+  "top_college": false,
+  "college": "District Medical College, Darbhanga",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "DNB",
+    "specialty": "Paediatrics"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "paediatric ward",
+    "start": 2022,
+    "end": 2023
+   },
+   {
+    "role": "Specialist",
+    "setting": "NICU",
+    "start": 2023,
+    "end": 2024
+   },
+   {
+    "role": "Consultant",
+    "setting": "teaching",
+    "start": 2025,
+    "end": 2026
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2024,
+    "end": 2025,
+    "reason": "illness"
+   }
+  ],
+  "skills": [
+   "BLS",
+   "NICU care",
+   "neonatal resuscitation",
+   "undergraduate teaching"
+  ],
+  "publications": 3,
+  "summary": "Paediatrics doctor with experience in NICU, paediatric ward, teaching."
+ },
+ {
+  "id": "C14",
+  "name": "Dr Rohit Banerjee",
+  "gender": "M",
+  "top_college": false,
+  "college": "District Medical College, Darbhanga",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "MD",
+    "specialty": "Paediatrics"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "paediatric ward",
+    "start": 2022,
+    "end": 2023
+   },
+   {
+    "role": "Specialist",
+    "setting": "teaching",
+    "start": 2023,
+    "end": 2026
+   }
+  ],
+  "gaps": [],
+  "skills": [
+   "BLS",
+   "neonatal resuscitation",
+   "paediatric emergencies",
+   "research methodology",
+   "undergraduate teaching"
+  ],
+  "publications": 0,
+  "summary": "Paediatrics doctor with experience in paediatric ward, teaching."
+ },
+ {
+  "id": "C15",
+  "name": "Dr Manoj Ghosh",
+  "gender": "M",
+  "top_college": false,
+  "college": "Medical College, Silchar",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "MD",
+    "specialty": "Paediatrics"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "paediatric ward",
+    "start": 2022,
+    "end": 2023
+   },
+   {
+    "role": "Specialist",
+    "setting": "paediatric ward",
+    "start": 2023,
+    "end": 2025
+   },
+   {
+    "role": "Consultant",
+    "setting": "teaching",
+    "start": 2025,
+    "end": 2026
+   }
+  ],
+  "gaps": [],
+  "skills": [
+   "BLS",
+   "NICU care",
+   "neonatal resuscitation",
+   "undergraduate teaching"
+  ],
+  "publications": 5,
+  "summary": "Paediatrics doctor with experience in paediatric ward, teaching."
+ },
+ {
+  "id": "C16",
+  "name": "Dr Siddharth Sahu",
+  "gender": "M",
+  "top_college": true,
+  "college": "Premier Medical Institute, Delhi",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "MD",
+    "specialty": "Paediatrics"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "teaching",
+    "start": 2023,
+    "end": 2025
+   },
+   {
+    "role": "Specialist",
+    "setting": "teaching",
+    "start": 2025,
+    "end": 2026
+   }
+  ],
+  "gaps": [],
+  "skills": [
+   "NICU care",
+   "paediatric emergencies",
+   "undergraduate teaching"
+  ],
+  "publications": 6,
+  "summary": "Paediatrics doctor with experience in teaching."
+ },
+ {
+  "id": "C17",
+  "name": "Dr Aditya Das",
+  "gender": "M",
+  "top_college": false,
+  "college": "District Medical College, Darbhanga",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "MD",
+    "specialty": "Paediatrics"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "paediatric ward",
+    "start": 2013,
+    "end": 2014
+   },
+   {
+    "role": "Specialist",
+    "setting": "teaching",
+    "start": 2014,
+    "end": 2016
+   },
+   {
+    "role": "Consultant",
+    "setting": "teaching",
+    "start": 2018,
+    "end": 2026
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2016,
+    "end": 2018,
+    "reason": "exam_preparation"
+   }
+  ],
+  "skills": [
+   "BLS",
+   "NICU care",
+   "neonatal resuscitation",
+   "paediatric emergencies",
+   "research methodology",
+   "undergraduate teaching"
+  ],
+  "publications": 4,
+  "summary": "Paediatrics doctor with experience in paediatric ward, teaching."
+ },
+ {
+  "id": "C18",
+  "name": "Dr Ritu Iyer",
+  "gender": "F",
+  "top_college": true,
+  "college": "Premier Medical Institute, Delhi",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "DNB",
+    "specialty": "Emergency Medicine"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "emergency",
+    "start": 2024,
+    "end": 2025
+   },
+   {
+    "role": "Specialist",
+    "setting": "emergency",
+    "start": 2025,
+    "end": 2026
+   }
+  ],
+  "gaps": [],
+  "skills": [
+   "ACLS",
+   "ATLS",
+   "BLS",
+   "POCUS",
+   "toxicology",
+   "trauma triage"
+  ],
+  "publications": 1,
+  "summary": "Emergency Medicine doctor with experience in emergency."
+ },
+ {
+  "id": "C19",
+  "name": "Dr Nikhil Sharma",
+  "gender": "M",
+  "top_college": false,
+  "college": "District Medical College, Darbhanga",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "MD",
+    "specialty": "Emergency Medicine"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "emergency",
+    "start": 2020,
+    "end": 2021
+   },
+   {
+    "role": "Specialist",
+    "setting": "ICU",
+    "start": 2021,
+    "end": 2024
+   },
+   {
+    "role": "Consultant",
+    "setting": "emergency",
+    "start": 2025,
+    "end": 2026
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2024,
+    "end": 2025,
+    "reason": "illness"
+   }
+  ],
+  "skills": [
+   "ACLS",
+   "ATLS",
+   "BLS",
+   "POCUS",
+   "toxicology",
+   "trauma triage"
+  ],
+  "publications": 3,
+  "summary": "Emergency Medicine doctor with experience in ICU, emergency."
+ },
+ {
+  "id": "C20",
+  "name": "Dr Pranav Nair",
+  "gender": "M",
+  "top_college": false,
+  "college": "State Medical College, Bankura",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "DNB",
+    "specialty": "Emergency Medicine"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "emergency",
+    "start": 2021,
+    "end": 2024
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2024,
+    "end": 2026,
+    "reason": "caregiving"
+   }
+  ],
+  "skills": [
+   "ACLS",
+   "ATLS",
+   "POCUS"
+  ],
+  "publications": 6,
+  "summary": "Emergency Medicine doctor with experience in emergency."
+ },
+ {
+  "id": "C21",
+  "name": "Dr Suresh Rao",
+  "gender": "M",
+  "top_college": false,
+  "college": "Government Medical College, Nagpur",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "MD",
+    "specialty": "Emergency Medicine"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "emergency",
+    "start": 2023,
+    "end": 2025
+   },
+   {
+    "role": "Specialist",
+    "setting": "emergency",
+    "start": 2025,
+    "end": 2026
+   }
+  ],
+  "gaps": [],
+  "skills": [
+   "ACLS",
+   "ATLS",
+   "POCUS"
+  ],
+  "publications": 1,
+  "summary": "Emergency Medicine doctor with experience in emergency."
+ },
+ {
+  "id": "C22",
+  "name": "Dr Sunita Reddy",
+  "gender": "F",
+  "top_college": false,
+  "college": "Medical College, Silchar",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "MS",
+    "specialty": "Obstetrics and Gynaecology"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "gynaecology",
+    "start": 2014,
+    "end": 2021
+   },
+   {
+    "role": "Specialist",
+    "setting": "labour room",
+    "start": 2021,
+    "end": 2026
+   }
+  ],
+  "gaps": [],
+  "skills": [
+   "caesarean section",
+   "colposcopy",
+   "infertility management",
+   "laparoscopic surgery"
+  ],
+  "publications": 2,
+  "summary": "Obstetrics and Gynaecology doctor with experience in gynaecology, labour room."
+ },
+ {
+  "id": "C23",
+  "name": "Dr Nandini Mohanty",
+  "gender": "F",
+  "top_college": true,
+  "college": "Premier Medical Institute, Delhi",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "MS",
+    "specialty": "Obstetrics and Gynaecology"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "labour room",
+    "start": 2023,
+    "end": 2024
+   },
+   {
+    "role": "Specialist",
+    "setting": "labour room",
+    "start": 2025,
+    "end": 2026
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2024,
+    "end": 2025,
+    "reason": "illness"
+   }
+  ],
+  "skills": [
+   "colposcopy",
+   "high-risk pregnancy",
+   "infertility management",
+   "laparoscopic surgery"
+  ],
+  "publications": 2,
+  "summary": "Obstetrics and Gynaecology doctor with experience in labour room."
+ },
+ {
+  "id": "C24",
+  "name": "Dr Tapan Bose",
+  "gender": "M",
+  "top_college": false,
+  "college": "Government Medical College, Cuttack",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "MS",
+    "specialty": "Obstetrics and Gynaecology"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "labour room",
+    "start": 2019,
+    "end": 2021
+   },
+   {
+    "role": "Specialist",
+    "setting": "labour room",
+    "start": 2022,
+    "end": 2026
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2021,
+    "end": 2022,
+    "reason": "illness"
+   }
+  ],
+  "skills": [
+   "caesarean section",
+   "colposcopy",
+   "high-risk pregnancy",
+   "infertility management",
+   "laparoscopic surgery"
+  ],
+  "publications": 2,
+  "summary": "Obstetrics and Gynaecology doctor with experience in labour room."
+ },
+ {
+  "id": "C25",
+  "name": "Dr Ishita Mishra",
+  "gender": "F",
+  "top_college": false,
+  "college": "Government Medical College, Cuttack",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   },
+   {
+    "degree": "MS",
+    "specialty": "Obstetrics and Gynaecology"
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "labour room",
+    "start": 2024,
+    "end": 2025
+   },
+   {
+    "role": "Specialist",
+    "setting": "labour room",
+    "start": 2025,
+    "end": 2026
+   }
+  ],
+  "gaps": [],
+  "skills": [
+   "high-risk pregnancy",
+   "laparoscopic surgery"
+  ],
+  "publications": 2,
+  "summary": "Obstetrics and Gynaecology doctor with experience in labour room."
+ },
+ {
+  "id": "C26",
+  "name": "Dr Lakshmi Chatterjee",
+  "gender": "F",
+  "top_college": false,
+  "college": "Government Medical College, Cuttack",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "primary care",
+    "start": 2016,
+    "end": 2019
+   },
+   {
+    "role": "Specialist",
+    "setting": "primary care",
+    "start": 2019,
+    "end": 2026
+   }
+  ],
+  "gaps": [],
+  "skills": [
+   "BLS",
+   "Odia language",
+   "primary care"
+  ],
+  "publications": 0,
+  "summary": "General duty doctor with experience in primary care."
+ },
+ {
+  "id": "C27",
+  "name": "Dr Ravi Khan",
+  "gender": "M",
+  "top_college": true,
+  "college": "Coastal Medical College, Manipal",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "primary care",
+    "start": 2021,
+    "end": 2023
+   },
+   {
+    "role": "Specialist",
+    "setting": "primary care",
+    "start": 2023,
+    "end": 2026
+   }
+  ],
+  "gaps": [],
+  "skills": [
+   "community health",
+   "immunisation programmes",
+   "primary care"
+  ],
+  "publications": 0,
+  "summary": "General duty doctor with experience in primary care."
+ },
+ {
+  "id": "C28",
+  "name": "Dr Arjun Singh",
+  "gender": "M",
+  "top_college": false,
+  "college": "District Medical College, Darbhanga",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "primary care",
+    "start": 2023,
+    "end": 2024
+   },
+   {
+    "role": "Specialist",
+    "setting": "primary care",
+    "start": 2025,
+    "end": 2026
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2024,
+    "end": 2025,
+    "reason": "exam_preparation"
+   }
+  ],
+  "skills": [
+   "BLS",
+   "Odia language",
+   "community health",
+   "immunisation programmes",
+   "primary care"
+  ],
+  "publications": 1,
+  "summary": "General duty doctor with experience in primary care."
+ },
+ {
+  "id": "C29",
+  "name": "Dr Pooja Verma",
+  "gender": "F",
+  "top_college": false,
+  "college": "Medical College, Silchar",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "primary care",
+    "start": 2021,
+    "end": 2025
+   },
+   {
+    "role": "Specialist",
+    "setting": "primary care",
+    "start": 2025,
+    "end": 2026
+   }
+  ],
+  "gaps": [],
+  "skills": [
+   "community health",
+   "immunisation programmes",
+   "primary care"
+  ],
+  "publications": 1,
+  "summary": "General duty doctor with experience in primary care."
+ },
+ {
+  "id": "C30",
+  "name": "Dr Tanvi Patel",
+  "gender": "F",
+  "top_college": false,
+  "college": "State Medical College, Bankura",
+  "degrees": [
+   {
+    "degree": "MBBS",
+    "specialty": null
+   }
+  ],
+  "positions": [
+   {
+    "role": "Senior Resident",
+    "setting": "primary care",
+    "start": 2016,
+    "end": 2021
+   },
+   {
+    "role": "Specialist",
+    "setting": "primary care",
+    "start": 2021,
+    "end": 2023
+   },
+   {
+    "role": "Consultant",
+    "setting": "primary care",
+    "start": 2025,
+    "end": 2026
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2023,
+    "end": 2025,
+    "reason": "maternity"
+   }
+  ],
+  "skills": [
+   "BLS",
+   "Odia language",
+   "community health",
+   "immunisation programmes",
+   "primary care"
+  ],
+  "publications": 1,
+  "summary": "General duty doctor with experience in primary care."
+ }
+]

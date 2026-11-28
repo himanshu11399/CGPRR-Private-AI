@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CGPRR Private AI Platform: Design Note</title>
+<style>
+@font-face { font-family: "InterV"; src: url("../frontend/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "InterV"; src: url("../frontend/node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2") format("woff2"); font-weight: 100 900; unicode-range: U+0100-024F, U+20A0-20CF; }
+@page { size: A4; margin: 9.5mm 11mm 9.5mm 11mm; }
+:root { --ink: #0a0a0a; --muted: #525252; --faint: #8a8a8a; --rule: #d4d4d4; --soft: #f4f4f4; --red: #b91c1c; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; font-family: "InterV", "Segoe UI", Arial, sans-serif; font-size: 8.05pt; line-height: 1.28; color: var(--ink); background: #fff; font-feature-settings: "tnum" 1, "cv11" 1; }
+.page { page-break-after: always; break-after: page; }
+
+h1 { font-size: 15pt; letter-spacing: -0.02em; margin: 0 0 1mm; line-height: 1.15; }
+h2 { font-size: 10pt; letter-spacing: -0.01em; margin: 2.6mm 0 1mm; padding-top: 1.3mm; border-top: 1.4pt solid var(--ink); break-after: avoid; }
+h2 .tag { display: inline-block; font-size: 7.5pt; font-weight: 700; background: var(--ink); color: #fff; padding: 0.3mm 1.6mm; margin-right: 1.8mm; border-radius: 1mm; vertical-align: 1px; }
+h3 { font-size: 8.5pt; margin: 1.7mm 0 0.5mm; break-after: avoid; }
+h3 .q { color: var(--muted); font-weight: 600; margin-right: 1mm; }
+p { margin: 0 0 1.1mm; }
+ul, ol { margin: 0 0 1.1mm; padding-left: 3.8mm; }
+li { margin: 0 0 0.25mm; }
+b, strong { font-weight: 650; }
+.muted { color: var(--muted); }
+.small { font-size: 7.6pt; }
+.meta { display: flex; justify-content: space-between; color: var(--muted); font-size: 7.6pt; border-bottom: 0.6pt solid var(--rule); padding-bottom: 1.4mm; margin-bottom: 2.4mm; }
+table { width: 100%; border-collapse: collapse; margin: 0.6mm 0 1.4mm; font-size: 7.4pt; break-inside: avoid; }
+th, td { text-align: left; padding: 0.55mm 1.2mm; border-bottom: 0.5pt solid var(--rule); vertical-align: top; }
+th { font-weight: 650; border-bottom: 0.9pt solid var(--ink); background: var(--soft); }
+td.n, th.n { text-align: right; white-space: nowrap; }
+tr.total td { font-weight: 650; border-top: 0.9pt solid var(--ink); }
+.box { border: 0.9pt solid var(--ink); border-radius: 1.6mm; padding: 2mm 2.6mm; margin: 1.6mm 0 2mm; break-inside: avoid; }
+.box.soft { border-color: var(--rule); background: var(--soft); }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5mm; }
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2.5mm; }
+.kpi { border: 0.7pt solid var(--rule); border-radius: 1.4mm; padding: 1.6mm 2mm; }
+.kpi .v { font-size: 12.5pt; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+.kpi .l { font-size: 7.2pt; color: var(--muted); }
+.ask { counter-reset: a; list-style: none; padding-left: 0; }
+.ask li { counter-increment: a; position: relative; padding-left: 5.4mm; margin-bottom: 1mm; }
+.ask li::before { content: counter(a); position: absolute; left: 0; top: 0.1mm; width: 3.8mm; height: 3.8mm; border-radius: 50%; background: var(--ink); color: #fff; font-size: 6.8pt; font-weight: 700; text-align: center; line-height: 3.8mm; }
+code, .mono { font-family: Consolas, "Cascadia Mono", monospace; font-size: 7.4pt; }
+.fail { color: var(--red); font-weight: 650; }
+.formula { font-family: Consolas, monospace; font-size: 7.5pt; background: var(--soft); border-left: 1.4pt solid var(--ink); padding: 1mm 2mm; margin: 0.8mm 0 1.4mm; }
+.foot { color: var(--faint); font-size: 7pt; margin-top: 1.4mm; }
+</style>
+</head>
+<body>
+
+<!-- ===================================================================== PAGE 1: EXECUTIVE SUMMARY (G1) -->
+<section class="page">
+  <div class="meta"><span>CGPRR group · Private LLM platform on one GPU · Design note</span><span>For the founder and the technical panel · 28 Nov 2026</span></div>
+  <h1>Executive summary: two products on one RTX 6000, live by 15 March 2027</h1>
+  <p class="muted" style="margin-bottom:2.2mm">All figures come from the case exhibits and are worked out in <span class="mono">CGPRR_calculations.xlsx</span>. Each tab of the workbook is named after the part of the case it answers. Change any yellow input cell and every result updates. Prototype results come from the Part E repository, which runs on a laptop CPU with one command.</p>
+
+  <div class="grid3" style="margin-bottom:2.4mm">
+    <div class="kpi"><div class="v">₹63.9 L</div><div class="l">3-year cost on-prem, 1 GPU (workstation already bought, so excluded). Cloud equivalent: ₹1.51 Cr</div></div>
+    <div class="kpi"><div class="v">₹689 vs ₹1,576</div><div class="l">per 1,000 chats, on-prem vs cloud, people included. Hirrx: ₹0.01 vs ₹0.62 per resume</div></div>
+    <div class="kpi"><div class="v">0 wrong figures</div><div class="l">shown in the prototype: an answer containing any figure not found in its cited notice is blocked, never shown</div></div>
+  </div>
+
+  <h3>What I will build</h3>
+  <ul>
+    <li><b>NEET.info Counsellor Assist.</b> Each question goes through four steps.
+      <ul>
+        <li>Fixed filters on session year, state, college and document status run <i>before</i> ranking, so a withdrawn or out-of-date notice can never be retrieved.</li>
+        <li>Fee, bond, seat and date questions (we expect about 60% of turns) are answered by copying the figure from a verified table, with no AI model writing the number.</li>
+        <li>Only open-ended questions go to the model.</li>
+        <li>A <b>numeric guard</b> checks every sentence. Each number must appear, with its unit, in the document that sentence cites. If any check fails, the answer is not shown and the family is offered a counsellor instead.</li>
+      </ul>
+      This makes Incident 1 impossible by design. In the prototype, removing the filters puts a wrong-state or wrong-year notice in the top 5 for <b>78%</b> of questions.</li>
+    <li><b>Hirrx Match.</b> Fixed rules decide eligibility (PG degree, years in the right setting, publications, against NMC norms).
+      <ul>
+        <li>Scoring is <b>blind</b>: the score cannot see name, gender, college, dates or career gaps.</li>
+        <li>Each two-line explanation is built only from those score features, so it cannot mention a gap (Incident 2).</li>
+        <li>A fairness audit on every release checks selection rates between groups (red line 0.80) and how high each group appears in the lists.</li>
+      </ul></li>
+  </ul>
+
+  <h3>On which model</h3>
+  <p><b>Model M (14B), 4-bit weights, 8-bit KV cache</b>, served with continuous batching and prefix caching. Lookup questions bypass the model entirely, and fixed rules decide which questions do. <b>Not Model L:</b> on this card L decodes at 36 tokens/s, so a 280-token answer takes 7.8 s for even a single user. With time-to-first-token that is 9.3 s, already past the 9 s p95 target before any queueing. L scores 9 points higher on the consultant's test (81% vs 72%), but that test ran on retrieval that found the right document only 71% of the time and still indexed the old fee PDF. With the structured path, the prototype's answer accuracy is 0.97 and it shows no unverified figure.</p>
+
+  <h3>By when, and to what quality</h3>
+  <p>The plan has 14 weekly milestones from 1 Dec, a go/no-go on <b>9 March</b> and launch on <b>15 March</b>. Launch is gated on a 500-question golden set built with two counsellors:</p>
+  <ul>
+    <li>recall@5 ≥ 0.90, and ≥ 0.85 within each language;</li>
+    <li>citation precision ≥ 0.95;</li>
+    <li><b>100% of shown figures verified, and 0 wrong fee or bond figures</b>;</li>
+    <li>refusal accuracy ≥ 0.90 and false refusal ≤ 0.10;</li>
+    <li>p95 latency within 2.5 s to the first token and 9 s for the full answer, measured in a load test at counselling-season peak.</li>
+  </ul>
+  <p>The prototype passes every gate on 40 questions, including 16 in Hindi or Bengali typed in Roman script. A 1.5B local model fails the same gate (answer accuracy 0.56), which shows the safeguards hold whichever model runs.</p>
+
+  <h3>Capacity in one line</h3>
+  <p>Under our design one GPU carries the counselling season at <b>0.94 of a GPU</b>; the consultant's design would need 7.2. The worst hour of result day needs 2.6 GPUs' worth of Model M. I would not buy hardware for 4 hours a year. Instead, result-day mode needs at least 68% of turns answered from verified tables and pre-verified cached answers, switches the remaining open questions to Model S, and uses the allowed 5% queue. The Hirrx backlog takes <b>18.8 GPU-hours, or 3 December nights</b>, at a priority below chat.</p>
+
+  <div class="box">
+    <b>What I am asking you to decide this week</b>
+    <ol class="ask" style="margin-top:1.2mm">
+      <li><b>Do not buy the second GPU now (₹10.5 L over 3 years).</b> Launch-period traffic is about 1,500 chats a day, under a tenth of one GPU. I will bring a buy / don't-buy decision by <b>30 April</b>, based on real March–April traffic and a load test. The triggers are on page 3.</li>
+      <li><b>Replace "give the closest answer" with "a verified figure, or a counsellor".</b> A family still gets the nearest <i>verified</i> figure, clearly labelled with its year and source, never a guess. The cost reasoning is in C4.</li>
+      <li><b>Give two counsellors 2 hours a day for 3 weeks from 22 December</b> to build the golden set, without which there is no launch gate.</li>
+      <li><b>Engage data-protection counsel this week</b> and answer the Incident 2 doctor's DPDP request within days, not weeks. The erasure runbook is in D3.</li>
+      <li><b>Do not rent GPU time at night</b> from this machine. It would earn about ₹1.5 L a year on a box that holds student and doctor data.</li>
+    </ol>
+  </div>
+  <p class="foot">Costs include my CTC (₹12 L/yr for 36 months) and a junior engineer from April 2027 (₹55,000 a month). Infrastructure alone (power, AC, UPS, expected hardware failures) is ₹10.3 L over 3 years.</p>
+</section>
+
+<!-- ===================================================================== PAGE 2: PART B -->
+<section>
+  <h2><span class="tag">B</span>Systems arithmetic: will one GPU do it?</h2>
+
+  <h3><span class="q">B1</span>KV cache per token, and concurrent 3,500-token sequences in 48 GB</h3>
+  <div class="formula">KV bytes/token = 2 (K and V) × layers × KV heads × head dim × bytes/value  ·  Free for KV = 48 − 4-bit weights − 4.8 (10% of VRAM)  ·  Sequences = ⌊free ÷ (KV/token × 3,500)⌋</div>
+  <table>
+    <tr><th>Model</th><th>KV</th><th class="n">Bytes / token</th><th class="n">GB / 3,500-tok seq</th><th class="n">Weights GB</th><th class="n">Free GB</th><th class="n">Seqs, 48 GB</th><th class="n">Seqs, 96 GB card</th></tr>
+    <tr><td>L (64 × 8 × 128)</td><td>16-bit</td><td class="n">2·64·8·128·2 = 262,144</td><td class="n">0.918</td><td class="n">19.0</td><td class="n">24.2</td><td class="n"><b>26</b></td><td class="n">73</td></tr>
+    <tr><td>L</td><td>8-bit</td><td class="n">131,072</td><td class="n">0.459</td><td class="n">19.0</td><td class="n">24.2</td><td class="n"><b>52</b></td><td class="n">146</td></tr>
+    <tr><td>XL (80 × 8 × 128)</td><td>16-bit</td><td class="n">2·80·8·128·2 = 327,680</td><td class="n">1.147</td><td class="n">40.5</td><td class="n">2.7</td><td class="n"><b>2</b></td><td class="n">40</td></tr>
+    <tr><td>XL</td><td>8-bit</td><td class="n">163,840</td><td class="n">0.573</td><td class="n">40.5</td><td class="n">2.7</td><td class="n"><b>4</b></td><td class="n">80</td></tr>
+  </table>
+  <p>XL is not viable on 48 GB: it holds 2–4 conversations at once. GB here is decimal (10⁹), as in Exhibit 3. If the card's 48 GB are binary (GiB), every row gains about 7% headroom, so these counts are conservative.</p>
+
+  <h3><span class="q">B2</span>The worst hour on result day, and why single-stream speed is the wrong number</h3>
+  <p>60,000 chats × 70% in 7–11 PM ÷ 4 h = 10,500 chats in the hour × 6 turns = 63,000 turns, which is <b>17.5 requests/s</b>. At 3,200 prompt tokens per turn that is <b>56,000 prompt tokens/s</b>; at 280 output tokens per turn, <b>4,900 output tokens/s</b>. A season day is 6.4 req/s, and a normal day 0.44 req/s. These figures assume traffic is spread evenly across the window. This is a lower bound, so the workbook has a peak-factor input; 1.3–1.5 is a reasonable stress test.</p>
+  <p><b>Why single-stream speed is the wrong number.</b> Decode is limited by memory bandwidth: each step reads every weight once. <b>Continuous batching</b> lets one weight read serve the whole batch, so throughput grows almost linearly until per-sequence KV reads dominate or memory runs out, while each user's own speed falls. The 9 s p95 therefore caps the batch. Each decode step:</p>
+  <div class="formula">step = weights ÷ BW + batch × KV per seq ÷ BW, with effective BW = 4-bit weights × single-stream tok/s (L: 19 × 36 = 684 GB/s, about 71% of the card's 960 GB/s spec) · step must be ≤ (9 s − 1.5 s TTFT budget) ÷ 280 = 26.8 ms · prefill GPU-s = 2 × params × uncached prompt tokens ÷ (364 TFLOPS × 45% MFU)</div>
+  <p><b>Prefix caching</b> reuses the KV of the repeated prompt (system prompt, earlier turns), cutting prefill and TTFT; retrieved chunks change every turn, so I assume a 30% hit rate. Our design also sends fewer, pre-filtered chunks: 1,300 prompt tokens instead of 3,200.</p>
+  <table>
+    <tr><th>Model, design</th><th class="n">Min step</th><th class="n">Batch (latency / memory)</th><th class="n">Prefill s / req</th><th class="n">Capacity req/s at 70% util</th><th class="n">GPUs: season</th><th class="n">GPUs: result day</th></tr>
+    <tr><td>M, consultant (3,200 tok, no routing)</td><td class="n">13.5 ms</td><td class="n">31 / 125</td><td class="n">0.55</td><td class="n">0.89</td><td class="n">7.2</td><td class="n">19.6</td></tr>
+    <tr><td><b>M, our design</b> (1,300 tok, 30% cache, 60% structured)</td><td class="n">13.5 ms</td><td class="n">74 / 290</td><td class="n">0.16</td><td class="n"><b>2.73</b></td><td class="n"><b>0.94</b></td><td class="n"><b>2.6</b></td></tr>
+    <tr><td>S, our design</td><td class="n">8.5 ms</td><td class="n">119 / 402</td><td class="n">0.09</td><td class="n">4.61</td><td class="n">0.56</td><td class="n">1.5</td></tr>
+    <tr><td>L, either design</td><td class="n fail">27.8 ms</td><td class="n fail">0 / 128</td><td class="n">0.36–1.25</td><td class="n fail">cannot meet p95</td><td class="n">–</td><td class="n">–</td></tr>
+  </table>
+  <p><b>Can Model L meet the p95 targets on one card? No, and the reason is time per user, not memory.</b> One decode step of L takes 27.8 ms, already above the 26.8 ms budget at batch size 1. A 280-token answer takes 7.8 s plus time to first token, so it misses 9 s with zero queueing. Speculative decoding (typically 1.5–2×) could rescue a small batch, but the gain shrinks as batches grow, and I would not plan on it before measuring. <b>The assumption I am least sure of</b> is 45% MFU in prefill for 4-bit kernels on Ada; the share of turns answered on the structured path is a close second. I measure both in week 2 and again in the week-9 load test.</p>
+
+  <h3><span class="q">B3</span>Hirrx backlog overnight without hurting chat</h3>
+  <table>
+    <tr><th>Step (240,000 resumes, 3,500 jobs)</th><th>Design</th><th class="n">GPU-hours</th></tr>
+    <tr><td>OCR of 30% scanned resumes (3 pages, 2 s/page)</td><td>CPU, 56 of 64 cores, in parallel</td><td class="n">0 (2.1 h of CPU)</td></tr>
+    <tr><td>Extract structured JSON (degrees, positions by setting, skills): 1,900 in, 300 out</td><td>Model S, batch 148 in 20 GB of KV</td><td class="n">17.9</td></tr>
+    <tr><td>Embeddings for resumes and jobs</td><td>335M-parameter encoder</td><td class="n">0.5</td></tr>
+    <tr><td>Cross-encoder re-rank: 200 candidates per job after eligibility rules + nearest-neighbour search</td><td>335M cross-encoder, 512 tokens/pair</td><td class="n">0.4</td></tr>
+    <tr><td>Explanations</td><td>Template from score features (no LLM)</td><td class="n">0</td></tr>
+    <tr class="total"><td colspan="2">Total. Optional LLM explanations with Model M would add 6.8 GPU-hours.</td><td class="n">18.8</td></tr>
+  </table>
+  <p><b>Schedule:</b> 3 nights in week 2 (8–10 Dec), 11 PM–6 AM, as low-priority work in the same serving engine. Chat requests pre-empt batch work, and both models stay loaded: M plus 6 GB of chat KV plus S plus 20 GB of batch KV plus overhead is 44.9 GB, under 48. December traffic is at the normal level of 1,500 chats a day, so evening chat is unaffected. Afterwards, 4,000 new resumes a week cost 0.42 GPU-hours, about 4 minutes a night, so each is ranked well within 24 hours.</p>
+
+  <h3><span class="q">B4</span>Recommendation and the second GPU</h3>
+  <p><b>Model M with AWQ-class 4-bit weights and an 8-bit KV cache.</b> Fixed rules route lookups to the structured path, so no model generates those figures. Model S handles Hirrx extraction at night and is the fallback for result-day overflow.</p>
+  <ul>
+    <li><b>What I give up:</b> 9 points on the consultant's quality test (72% vs 81%). That test mostly measured the open questions, and the lookups that matter most no longer depend on the model.</li>
+    <li><b>What I gain:</b> a single-user full answer in 1.5 + 280/74 = <b>5.3 s</b> vs 9.3 s for L, and the season served on one card with no ₹10.5 L second GPU.</li>
+    <li><b>A 96 GB card</b> would add concurrency, not speed: XL still decodes at 15 tok/s, so a 280-token answer takes about 19 s. It would let M and L stay loaded side by side, and give the batch work more room.</li>
+  </ul>
+  <div class="box soft"><b>I will ask for the second GPU (₹8.9 L) if any of these is true by 30 April:</b>
+    <ol style="margin:0.6mm 0 0">
+      <li>The load test at 6.4 req/s fails p95 time-to-first-token or full answer. Equivalently, measured Model M capacity is below the season's 2.57 LLM requests/s. That happens if the structured share falls below about 58% or MFU below about 41%, so the season margin is thin.</li>
+      <li>Result-day mode cannot keep the queue at or below 5% at 17.5 req/s.</li>
+      <li>A third workload is approved for this machine.</li>
+    </ol></div>
+</section>
+
+<!-- ===================================================================== PAGE 3: PART C -->
+<section>
+  <h2><span class="tag">C</span>Retrieval and evaluation that a regulator could audit</h2>
+
+  <h3><span class="q">C1</span>Document pipeline for official sources</h3>
+  <ol>
+    <li><b>Source registry</b> of every issuer and URL (MCC, state DME counselling sites, NMC seat matrices, fee gazettes, prospectuses). A daily crawler stores each original unchanged with its SHA-256 hash. Prospectuses are labelled non-official and are never the source of a figure.</li>
+    <li><b>Parsing.</b> Born-digital PDFs go through a PDF text and table extractor. Scanned PDFs go through OCR with Hindi and Bengali language packs, then a table-structure model. Every table row becomes <b>one chunk with its context repeated</b>, e.g. "Aravali · Haryana · 2026-27 · management quota · tuition · ₹15,40,000 · page 3", and also one row in a <b>structured facts table</b> (college, session, quota, field, value, unit, doc_id, page). The structured path answers from this table.</li>
+    <li><b>Metadata on every chunk:</b> issuer, state, session year, quota, college, document type, effective date, <b>status</b> (active / superseded / withdrawn / unofficial), and which document it supersedes.</li>
+    <li><b>Human sign-off.</b> No fee or bond figure goes live until a counsellor checks it against the PDF page image and an engineer approves the load. Low OCR confidence on a number always goes to a person.</li>
+    <li><b>Retirement.</b> A corrigendum or new-session notice marks the old one superseded <i>in the same change</i> (the prototype refuses a corpus where both are active). Superseded documents leave the live index but stay archived with the reason. The index is swapped atomically under a version tag, and every answer logs that version and the hash of each cited document, so any past answer can be replayed.</li>
+    <li><b>Query side.</b> The session year comes from the question ("2025-26", "pichle saal", "last year"). If none is given, the default is the current counselling session, and the answer says so. State, college and quota go through alias tables and fuzzy matching, then <b>fixed filters</b> apply before ranking. Incident 1 had two causes: two states were mixed in one chunk set, and citations were never checked sentence by sentence. Filters fix the first and the per-sentence guard (C3) fixes the second.</li>
+  </ol>
+
+  <h3><span class="q">C2</span>Hindi and Bengali typed in Roman script (pilot recall@5: 0.52 vs 0.88 for English)</h3>
+  <table>
+    <tr><th>Approach</th><th>Expected effect on Roman-Bengali recall@5</th><th class="n">Added latency</th><th>Risk / note</th></tr>
+    <tr><td>Glossary + number and alias normalisation ("koto taka", "jamanat", lakh/crore, college nicknames)</td><td>+0.10 to +0.15</td><td class="n">&lt; 1 ms</td><td>Only covers the words it has. Learn new terms from query logs every week.</td></tr>
+    <tr><td>Transliterate to native script, then retrieve</td><td>+0.10 to +0.20</td><td class="n">20–40 ms CPU</td><td>Mangles English entity names ("Aravali", "NRI quota"). Apply it only to non-entity tokens.</td></tr>
+    <tr><td>Multilingual dense embeddings alone</td><td>+0.15 to +0.25</td><td class="n">10–20 ms</td><td>Weak on exact numbers and IDs, so pair with BM25.</td></tr>
+    <tr><td><b>Hybrid BM25 + multilingual dense + RRF + multilingual cross-encoder re-ranker</b></td><td><b>+0.25 to +0.35</b></td><td class="n">60–120 ms GPU (30 candidates)</td><td>Recommended, together with the glossary and fixed filters.</td></tr>
+    <tr><td>LLM rewrites the query</td><td>+0.15 to +0.25</td><td class="n">300–800 ms TTFT</td><td>Competes with answers for the GPU at peak, and can add entities or numbers. Use it offline only, to grow the glossary.</td></tr>
+  </table>
+  <p>Effects are estimates, to be measured on a Roman-Bengali slice of at least 100 golden questions (target ≥ 0.85). The prototype (glossary + BM25 + multilingual MiniLM + RRF) reaches 1.00 on 13 Roman questions, but I wrote both documents and questions, so that shows the pipeline works, not its real recall.</p>
+
+  <h3><span class="q">C3</span>Release gate (no launch below any threshold), golden set, and the numeric guard</h3>
+  <table>
+    <tr><th>Metric (500-question golden set + load test)</th><th class="n">Launch threshold</th><th class="n">Prototype (40 Qs)</th></tr>
+    <tr><td>recall@5, overall / within each language slice</td><td class="n">≥ 0.90 / ≥ 0.85</td><td class="n">1.00 / 1.00</td></tr>
+    <tr><td>nDCG@10 (graded: notice that answers = 2, related = 1)</td><td class="n">≥ 0.80</td><td class="n">MRR 0.97</td></tr>
+    <tr><td>Citation precision (each cited document supports its sentence)</td><td class="n">≥ 0.95</td><td class="n">1.00</td></tr>
+    <tr><td><b>Numeric faithfulness of shown answers; wrong fee/bond shown</b></td><td class="n"><b>1.00; 0 of 500</b></td><td class="n">1.00; 0</td></tr>
+    <tr><td>Refusal accuracy on unanswerable / false refusal on answerable</td><td class="n">≥ 0.90 / ≤ 0.10</td><td class="n">1.00 / 0.00</td></tr>
+    <tr><td>Answer accuracy (counsellor-judged, fully correct and cited)</td><td class="n">≥ 0.85</td><td class="n">0.97</td></tr>
+    <tr><td>p95 TTFT / full answer at 6.4 req/s; queued chats at result-day load</td><td class="n">≤ 2.5 s / ≤ 9 s; ≤ 5%</td><td class="n">week 9</td></tr>
+  </table>
+  <p><b>Golden set: 500 questions in 3 weeks with two counsellors.</b> Week 1: collect 400 real questions from anonymised chat and WhatsApp logs in the language mix (62/21/14/3%), oversampling Bengali to 100; add 80 unanswerable traps (old session, wrong state, unknown quota, broker pitch) and 20 multi-turn questions. Weeks 2–3: each counsellor labels gold document IDs, figure and answer at about 6 minutes a question (2 hours a day each); 20% are labelled by both, agreement must reach Cohen's κ ≥ 0.70, and I settle disagreements. 100 questions are locked away for the go/no-go.</p>
+  <p><b>Stopping unsupported numbers.</b> (1) Lookups copy the value from the facts table, so no model generates the figure. (2) A per-sentence guard requires every number, including numbers in words (English, Hindi, Bengali) and lakh/crore forms, to appear in a document that sentence cites, with a compatible unit: money, years, percentages, dates and sessions are checked separately, so "₹5" cannot be justified by "5 years". (3) It fails closed: any failure blocks the whole answer and offers a counsellor; two more checks block wrong-script answers and lookup answers with no figure. With a local 1.5B model, <b>31% of generated figures were unsupported and 0% reached the user</b>. Known gap: the guard proves a figure is <i>in</i> the cited notice, not that it is the right field (hostel vs tuition); the structured path covers that for lookups.</p>
+
+  <h3><span class="q">C4</span>"If unsure, give the closest answer"? Against.</h3>
+  <p>In this domain "closest" means a figure from another year, state or college, which is exactly Incident 1. The bond was quoted as ₹5 lakh when the notice said ₹10 lakh. That family's exposure was ₹5 lakh, plus what it nearly paid a broker. For NEET.info the cost is trust: the business sells exactly one thing, the right number, and one screenshot of a wrong fee undoes it. "Let me check" is cheap. A counsellor callback costs about ₹40 (assuming ₹40,000 a month and an 8-minute call). Suppose 100 uncertain answers would be right 70% of the time. Guessing saves about ₹2,800 of callbacks and puts up to ₹1.5 crore of family decisions at risk (30 × ₹5 lakh). What families hate is a dead end, not caution. So the assistant never just says "I don't know". It shows the nearest <i>verified</i> figure, labelled with its year and source, and books a counsellor.</p>
+</section>
+
+<!-- ===================================================================== PAGE 4: PART D -->
+<section>
+  <h2><span class="tag">D</span>Hirrx Match: ranking, fairness and the law</h2>
+
+  <h3><span class="q">D1</span>Ranking architecture: learned where the input is messy, rules where the decision must be explained</h3>
+  <table>
+    <tr><th>Stage</th><th>Learned or rule</th><th>Why</th></tr>
+    <tr><td>PDF text / OCR, then extraction into a fixed JSON schema (degrees, registrations, positions with setting and years, skills, publications)</td><td>Learned (Model S), schema-validated</td><td>Resumes are free-form. The extracted fields are checked on 200 hand-labelled resumes before use.</td></tr>
+    <tr><td><b>Blind scoring view:</b> only degrees, years per clinical setting, skills and publication count pass through. Name, gender, photo, college, dates and gaps never reach the scorer.</td><td>Rule (allowlist)</td><td>Bias cannot come from fields the scorer never receives. The allowlist is unit-tested.</td></tr>
+    <tr><td>Eligibility: PG in the specialty, minimum years in the right setting, publications for faculty posts (NMC norms)</td><td>Rule</td><td>These are legal minimums, not preferences. The candidate sees exactly which rule was not met.</td></tr>
+    <tr><td>Candidate retrieval (nearest-neighbour embeddings, top 200 per job), then cross-encoder re-rank</td><td>Learned</td><td>Matches synonyms ("FCCS", "critical care") that keyword rules miss.</td></tr>
+    <tr><td>Score = required skills 45 + preferred skills 10 + experience 30 (capped at 2× the job minimum) + semantic match 15</td><td>Rule (fixed weights)</td><td>Easy to audit. Recruiters disagreed with each other on 23% of items, so their labels are too noisy to learn from yet. Weights are learned later from adjudicated labels, with a fairness check on every change.</td></tr>
+    <tr><td>Two-line explanation</td><td>Template from score features</td><td>It can only mention what the scorer saw, so it cannot mention a gap (Incident 2). Costs 0 GPU-hours.</td></tr>
+  </table>
+
+  <h3><span class="q">D2</span>Diagnosing the gaps in Exhibit 4, measuring them, and two fixes</h3>
+  <p><b>Selection-rate ratio = (share in top 10 ÷ share in pool) for the group, divided by the same for the comparison group.</b></p>
+  <p>Women: (27/41) ÷ (73/59) = <b>0.53</b>. Other colleges vs the 12 "top" colleges: (42/81) ÷ (58/19) = <b>0.17</b>. Both are far below the 0.80 screening line.</p>
+  <p><b>Likely causes.</b> Women: career gaps penalised as lost experience or "instability", names and gendered words leaking into text embeddings, and recruiter labels carrying past preferences. Colleges: prestige used as a feature, directly or through embedding similarity. "Reflects quality" is a claim to test against outcomes, not a conclusion.</p>
+  <p><b>Measurement and threshold.</b> I compute both on the eligible pool for every job and pool them per release:</p>
+  <ul>
+    <li><b>Selection-rate ratio at top 10 ≥ 0.80.</b> This is a screening heuristic borrowed from US practice, not an Indian legal test.</li>
+    <li><b>Exposure ratio ≥ 0.90.</b> Exposure gives each rank a position weight of 1/log₂(1+rank), because rank 1 is seen far more than rank 10.</li>
+  </ul>
+  <p>Falling below either threshold blocks a scorer change from release.</p>
+  <ul>
+    <li><b>Fix 1:</b> score through the blind view only. Experience is counted as years worked in the relevant setting, so a gap neither subtracts nor counts as experience.</li>
+    <li><b>Fix 2:</b> remove the prestige bonus and the gap penalty. Explanations come from score features only.</li>
+  </ul>
+  <p><b>In the prototype:</b> the consultant-style baseline (+12 for a top college, −8 per gap year) fails at a college ratio of 0.62. The blind scorer gives 1.15 for colleges and 0.83 for women vs men. Closing every gap leaves <b>every blind score unchanged</b>, while the baseline drops 14–22 points. One caveat: my synthetic pool spreads gaps across men and women, so the baseline does not reproduce the 27% vs 41% gender gap here.</p>
+  <p><b>Without asking anyone their gender:</b> the scorer never needs it. The audit uses (a) <i>voluntary</i>, separately stored self-identification, kept apart from the ranking and with its own consent, and (b) counterfactual tests that close a gap and confirm the score does not change. Those tests need no gender at all. I would not infer gender from names: that is new personal data, and it is wrong often enough to mislead the audit.</p>
+
+  <h3><span class="q">D3</span>Incident 2 and the DPDP Act, 2023</h3>
+  <p>Hirrx decides why and how the doctor's data is processed, so it acts as a <b>Data Fiduciary</b>. The hospital that received her profile is very likely a separate fiduciary.</p>
+  <table>
+    <tr><th>Right / duty (Act section, my reading)</th><th>What Hirrx must be able to do</th></tr>
+    <tr><td>Notice (s.5) and consent (s.6)</td><td>An itemised notice of the data held, the purposes (matching, sharing with named employers) and how to withdraw. Consent per purpose, recorded with its version. Withdrawing must be as easy as giving consent.</td></tr>
+    <tr><td>Access (s.11)</td><td>A summary of her data and its processing, and every fiduciary and processor it was shared with (e.g. the Chennai hospital).</td></tr>
+    <tr><td>Correction and erasure (s.12); erasure on withdrawal or once the purpose is served (s.8(7))</td><td>Correct or erase across every store, processors included, and confirm when done.</td></tr>
+    <tr><td>Grievance (s.13), nominee (s.14), safeguards and breach notice (s.8(5)–(6))</td><td>A named grievance officer and response clock, encryption, access logs, and breach notification to the Board and to her.</td></tr>
+  </table>
+  <p><b>Engineering erasure.</b> Every store is keyed by an internal <span class="mono">candidate_id</span>, and logs hold only that ID, never resume text.</p>
+  <ol>
+    <li><b>Find:</b> look up the data map for raw PDF, OCR text, extracted JSON, embedding, cross-encoder scores, cached shortlists, explanation strings, logs, backups and evaluation sets.</li>
+    <li><b>Vector index:</b> delete by ID (tombstone plus a filter at query time takes effect immediately). Then compact or rebuild the index within 7 days. Verify by querying with her own stored embedding and confirming her ID never returns.</li>
+    <li><b>Caches and shortlists:</b> purge by key, then recompute the affected jobs.</li>
+    <li><b>Backups:</b> each candidate's records are encrypted under their own key, and erasure deletes that key ("crypto-shredding"). Backups that expire after 30 days then hold only unreadable data.</li>
+    <li><b>Models:</b> we do not fine-tune on resumes, so no model weights contain her.</li>
+    <li><b>Tell the people involved:</b> notify the hospital, as recipient, to erase its copy. Send her an access summary, then a completion confirmation. Apologise to her and to the HR head for the explanation, which the new template cannot produce.</li>
+  </ol>
+  <p><b>To check with counsel:</b> which DPDP Rules provisions and response timelines are in force on 1 Dec 2026 (the Rules were notified in November 2025 with phased commencement); whether "legitimate use" for employment (s.7) covers an intermediary like Hirrx or consent is needed; whether we may keep a minimal record of the erasure request; whether other laws require keeping any field; and whether Hirrx must ensure the hospital erases or only notify it. I treat embeddings as personal data unless counsel says otherwise.</p>
+</section>
+
+<!-- ===================================================================== PAGE 5: PART F -->
+<section>
+  <h2><span class="tag">F</span>Build or buy, in rupees</h2>
+
+  <h3><span class="q">F1</span>Three-year total cost of ownership (INR, incl. GST; Dec 2026 – Nov 2029)</h3>
+  <table>
+    <tr><th>Line item</th><th class="n">On-prem, 1 GPU</th><th class="n">On-prem, 2 GPUs</th><th class="n">Cloud (if allowed)</th><th>Basis</th></tr>
+    <tr><td>Workstation (sunk)</td><td class="n">14,80,000</td><td class="n">14,80,000</td><td class="n">0</td><td>Already spent, so excluded from the decision view</td></tr>
+    <tr><td>Second GPU</td><td class="n">0</td><td class="n">8,90,000</td><td class="n">0</td><td>Exhibit 1</td></tr>
+    <tr><td>UPS and cooling, plus ₹6,500/month upkeep</td><td class="n">4,44,000</td><td class="n">4,44,000</td><td class="n">0</td><td>2,10,000 + 36 × 6,500</td></tr>
+    <tr><td>Workstation electricity</td><td class="n">1,63,111</td><td class="n">1,94,016</td><td class="n">0</td><td>(1.2 kW × 8 h + 0.35 kW × 16 h) × ₹9.80 × 1,095 days</td></tr>
+    <tr><td>AC electricity (assumption)</td><td class="n">2,31,790</td><td class="n">2,31,790</td><td class="n">0</td><td>0.9 kW average, 24 h; the room is 34–36 °C without AC</td></tr>
+    <tr><td>Replacement risk (expected)</td><td class="n">1,86,600</td><td class="n">3,20,100</td><td class="n">0</td><td>5%/yr GPU failure × ₹8.9 L + 3%/yr on other parts</td></tr>
+    <tr><td>Tokens: Counsellor Assist</td><td class="n">0</td><td class="n">0</td><td class="n">1,01,11,374</td><td>3.09 M chats/yr × 6 × (3,200 × ₹42 + 280 × ₹170)/M</td></tr>
+    <tr><td>Tokens: Hirrx</td><td class="n">0</td><td class="n">0</td><td class="n">5,37,990</td><td>Extraction + top-10 explanations, 8.64 lakh resumes</td></tr>
+    <tr><td>My time (CTC ₹12 L/yr) + junior (₹55,000 × 32 months)</td><td class="n">53,60,000</td><td class="n">53,60,000</td><td class="n">44,80,000</td><td>The cloud plan still needs half a junior for ingestion and evaluation</td></tr>
+    <tr class="total"><td>Total, excluding sunk workstation (decision view)</td><td class="n">63,85,501</td><td class="n">74,39,906</td><td class="n">1,51,29,364</td><td>Including sunk: 78.7 L / 89.2 L</td></tr>
+    <tr><td>Cost per 1,000 chats: fully loaded / infrastructure only</td><td class="n">₹689 / ₹110</td><td class="n">₹801 / ₹222</td><td class="n">₹1,576 / ₹1,092</td><td>Hirrx's share is allocated by GPU-hours</td></tr>
+    <tr><td>Cost per resume ranked (infrastructure)</td><td class="n">₹0.01</td><td class="n">₹0.02</td><td class="n">₹0.62</td><td>Hirrx uses about 1% of GPU load hours</td></tr>
+  </table>
+  <p><b>Break-even</b> (decision view, against the per-chat cloud cost):</p>
+  <ul>
+    <li>At Exhibit 2 token counts the cloud costs ₹1.09 a chat, so on-prem wins above <b>4.2 lakh chats a year</b>.</li>
+    <li>Give the cloud our design's efficiencies too (routing and shorter prompts, ₹0.25 a chat) and the break-even rises to <b>18.6 lakh chats a year</b>.</li>
+    <li>The forecast is <b>30.9 lakh</b>, 1.66× that.</li>
+  </ul>
+  <p>On-prem is cheaper even on the comparison most generous to the cloud, so on cost alone the margin is real but moderate. Privacy decides it anyway: the founder's first rule excludes sending personal data out. <b>Replacement risk</b> is covered by a degraded mode rather than a spare card. Retrieval, the structured path and the guard all run on CPU (the prototype proves it), so fee and bond lookups survive a GPU failure while the card is replaced.</p>
+
+  <h3><span class="q">F2</span>Renting spare GPU hours at night</h3>
+  <p>Spare capacity is the 7-hour night window minus 0.06 GPU-hours of nightly Hirrx work, less 15 reserved peak nights: <b>2,429 GPU-hours a year</b>. At about <b>₹120 per GPU-hour</b> (an assumption; Indian list prices for 48 GB cards run roughly ₹100–180) and 50% occupancy, that is <b>₹1.46 L a year, 6.9% of the 3-year TCO</b>.</p>
+  <p><b>Recommendation: no.</b> The same GPU, disks and memory hold student and doctor data. Ada RTX cards have no hardware partitioning (MIG), so isolation would rest on software alone, for under ₹1.5 L a year. If WeAI Labs wants a rental line, it should be a separate box, with these conditions even then: its own VLAN with no route to our network; no personal data on it, ever; client code in sandboxed containers (gVisor/Kata) with no host shell; GPU memory and disks wiped and a reboot between tenants; a signed data-processing agreement, and audit logs kept for a year.</p>
+
+  <h3><span class="q">F3</span>14-week plan, 1 Dec 2026 to 15 Mar 2027</h3>
+  <table>
+    <tr><th>Wk</th><th>Starts</th><th>Milestone (each one is something demonstrable)</th><th>Wk</th><th>Starts</th><th>Milestone</th></tr>
+    <tr><td>1</td><td>1 Dec</td><td>Workstation, UPS and AC in; serving stack up. Answer the Incident 2 doctor; data map; engage counsel</td><td>8</td><td>19 Jan</td><td>DPDP flows: notice, consent, access, erasure across every store, with a test that proves it</td></tr>
+    <tr><td>2</td><td>8 Dec</td><td>Benchmark S/M/L on this card (MFU, TTFT, batch decode). Hirrx backlog over 3 nights</td><td>9</td><td>26 Jan</td><td>Load test at 6.4 and 17.5 req/s; result-day mode tested; first look at the second-GPU triggers</td></tr>
+    <tr><td>3</td><td>15 Dec</td><td>Ingestion: OCR, tables, facts table, versioning and retirement; 2026-27 notices loaded and signed off</td><td>10</td><td>2 Feb</td><td>Fix-it week from evaluation failures; counsellor console and hand-off flow</td></tr>
+    <tr><td>4</td><td>22 Dec</td><td>Golden set week 1; hybrid retrieval and filters on the real corpus</td><td>11</td><td>9 Feb</td><td>Shadow pilot: counsellors see every answer before families do</td></tr>
+    <tr><td>5</td><td>29 Dec</td><td>Golden set week 2; Roman Hindi/Bengali (glossary from logs, re-ranker)</td><td>12</td><td>16 Feb</td><td>Closed beta with 200 families; Hirrx pilot with 2 hospitals</td></tr>
+    <tr><td>6</td><td>5 Jan</td><td>500 questions locked; guard and structured path on real data; first full evaluation</td><td>13</td><td>23 Feb</td><td>Red team (broker prompts, poisoned PDFs); GPU-failure drill in CPU-only degraded mode</td></tr>
+    <tr><td>7</td><td>12 Jan</td><td>Hirrx: extraction checked on 200 labelled resumes; NMC rules verified; fairness audit</td><td>14</td><td>2 Mar</td><td>Release gate on the full set and the 100 locked-away questions. <b>Go/no-go on 9 Mar</b>; launch on 15 Mar</td></tr>
+  </table>
+  <p><b>Three biggest risks:</b></p>
+  <ol>
+    <li><b>Late or poorly scanned 2027 notices</b> lead to wrong figures. Mitigation: two-person sign-off and the facts table; a figure that is not signed off is never shown.</li>
+    <li><b>Capacity falls short</b> because MFU or the structured share is below what I assumed. Mitigation: measured in weeks 2 and 9; the second-GPU decision is due 30 April, before the June season.</li>
+    <li><b>Counsellor time and Bengali recall.</b> Mitigation: protected hours from 22 December and a Bengali slice of at least 100 questions.</li>
+  </ol>
+  <p><b>Go/no-go on 9 March:</b> every C3 threshold is met on both sets, with zero wrong fee or bond figures, the p95 targets met in the load test, and the erasure and GPU-failure drills passed. Missing any one means no-go. In that case we launch the structured path only (verified lookups plus a counsellor), which needs no model.</p>
+</section>
+
+<!-- ===================================================================== PAGE 6: G2 + ASSUMPTIONS -->
+<section>
+  <h2><span class="tag">G</span>The one thing I think is wrong, and how I would say it</h2>
+  <p><b>What is wrong: treating this as a model choice.</b> The consultant's plan, and the Exhibit 3 table it rests on, frame the decision as "pick the model with the best score". The evidence says otherwise.</p>
+  <ul>
+    <li><b>11 of the 14 wrong fee figures came from an out-of-date PDF still in the index.</b> The consultant called that "a data problem, not an AI problem". But the data pipeline <i>is</i> the AI system. A model scoring 100% would have cited that PDF just as confidently.</li>
+    <li><b>9.3% of answers contained a number that was not in the retrieved context</b>, and nothing checked them.</li>
+    <li><b>The model with the best score, L, cannot meet the latency target on this card</b> even for a single user.</li>
+  </ul>
+  <p>The fixes that protect families (versioned sources, fixed filters, a structured path, a guard that fails closed) do not depend on the model, and all run in the prototype. The model choice mostly decides cost and latency.</p>
+  <p><b>How I would tell the founder:</b> in five minutes, in his terms. First I would show the Guard Lab with Incident 1 replayed: the ₹5 lakh answer is blocked live, because ₹5 lakh is not in the cited notice. Then three sentences:</p>
+  <p>"The wrong fees came from the pipeline, not the model. I can make wrong figures impossible to show for ₹63.9 L over three years, people included. The bigger model would cost a second GPU and still be too slow." Then I would ask for the five decisions on page 1.</p>
+
+  <h2><span class="tag">A</span>Assumptions, how the panel can re-plan live, and what I would verify</h2>
+  <table>
+    <tr><th>Assumption (yellow cell in Inputs)</th><th class="n">Value</th><th>Effect if wrong, and how I check it</th></tr>
+    <tr><td>Prefill MFU for 4-bit kernels on Ada</td><td class="n">45%</td><td>Least certain. Below about 41%, one GPU no longer carries the season at a 70% utilisation target, so that becomes a second-GPU trigger. Measured in week 2.</td></tr>
+    <tr><td>Share of turns answered by the structured path</td><td class="n">60%</td><td>Below about 58%, one GPU no longer carries the season (6.4 × 42% = 2.7 LLM req/s, which is the capacity of one card). Measured on March–April real traffic; it decides the second GPU.</td></tr>
+    <tr><td>Prompt tokens, our design / prefix-cache hit share</td><td class="n">1,300 / 30%</td><td>System prompt of 400 plus 3 filtered chunks of 300. Checked from logs in the shadow pilot.</td></tr>
+    <tr><td>Worst-hour factor inside 7–11 PM</td><td class="n">1.0</td><td>A lower bound. At 1.4, result day needs 3.6 GPUs' worth of M, so result-day mode carries more of the load.</td></tr>
+    <tr><td>Load hours; AC draw; GPU failure; rental price; callback cost</td><td class="n">8 h; 0.9 kW; 5%; ₹120; ₹40</td><td>Power is about 6% of TCO. None of these changes a recommendation within ±50%.</td></tr>
+    <tr><td>VRAM (re-plan example)</td><td class="n">48 → 96 GB</td><td>B1 recomputes: L goes to 73/146 sequences, XL becomes possible but still runs about 19 s an answer. The recommendation stays M.</td></tr>
+  </table>
+  <p><b>Not assumed, to verify and with whom:</b> NMC faculty norms and PG equivalences (NMC regulations, with our medical-college clients); DPDP Rules commencement and timelines (counsel); bond and fee rules only from the notices themselves; RTX 6000 Ada throughput and bandwidth (NVIDIA datasheet, then week-2 benchmark).</p>
+
+  <h2><span class="tag">E</span>What the prototype proves (one command: <span class="mono" style="font-size:8pt">uv run cgprr-demo</span>)</h2>
+  <p>Filters: without them a wrong-session or wrong-state notice is in the top 5 for 78% of questions, with them 0. Guard: 43 tests; with Qwen2.5-1.5B, 31% of generated figures were unsupported and 0% shown, and that model fails the gate. Refusals: 8 of 8 unanswerable questions refused by rules, 0 false refusals. Hirrx: baseline college ratio 0.62 vs 1.15 blind; blind scores unchanged when gaps are removed; the Incident 2 mirror ranks first. <b>Failure I could not fix:</b> Q19 "total cost for 5 years" needs ₹86,75,000, which is in no source, so the guard forbids it. The fix is a calculator whose output the guard re-derives from cited figures, a deliberate change to the rule. Engineering: 105 tests, strict mypy and TypeScript, and a local-only web UI with no network calls (enforced by a test).</p>
+  
+</section>
+</body>
+</html>
